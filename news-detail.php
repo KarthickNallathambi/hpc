@@ -66,7 +66,7 @@ if (!$news) {
         .news-poster {
             width: 100%;
             max-height: 500px;
-            object-fit: cover;
+            object-fit: contain !important;
             border-radius: 10px;
             margin-bottom: 30px;
         }
@@ -159,7 +159,7 @@ if (!$news) {
         <div class="container">
         <div class="section-title">
                 <span>News and Event</span>
-                <h2>view full details</h2>
+                <h2>View Full Details</h2>
                 <!-- <p>Updated</p> -->
             </div>
 

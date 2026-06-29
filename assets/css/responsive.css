@@ -80,7 +80,7 @@
   }
   .banner-content-2 .content h1 {
     font-size: 26px;
-    font-family: 'blackchancery';
+    font-family: 'Cardo', serif !important;
   }
   .banner-content-2 .content span{
     font-size: 16px;
@@ -1951,12 +1951,12 @@
   .banner-content-2 .content h1 {
     font-size: 50px;
     margin-bottom: 20px;
-        font-family: 'blackchancery';
+        font-family: 'blackchancery' !important;
 
   }
   .banner-content-2 .content p {
-    font-size: 16px;
-    margin-bottom: 40px;
+    /* font-size: 16px;
+    margin-bottom: 40px; */
   }
   .banner-spacing {
     padding-top: 150px;
@@ -2867,7 +2867,7 @@
   }
   .banner-content-2 .content h1 {
     font-size: 65px;
-        font-family: 'blackchancery';
+        font-family: 'blackchancery' !important;
 
   }
   .banner-content-2 .content p {
@@ -2922,7 +2922,7 @@
     font-size: 20px;
   }
   .features-content-2 .academic-item .content h4 {
-    font-size: 20px;
+    font-size: 18px;
   }
   .features-content-2 .academic-item .image .number h3 {
     font-size: 80px;
@@ -3869,8 +3869,8 @@
     font-size: 65px;
   }
   .banner-content-2 .content p {
-    font-size: 16px;
-        font-family: 'blackchancery';
+    /* font-size: 16px;
+        font-family: 'blackchancery' !important; */
 
   }
   .banner-content-2 .content .buttons-action {
@@ -3922,7 +3922,7 @@
     font-size: 20px;
   }
   .features-content-2 .academic-item .content h4 {
-    font-size: 20px;
+    font-size: 18px;
   }
   .features-content-2 .academic-item .image .number h3 {
     font-size: 80px;
@@ -4475,10 +4475,11 @@
 @media only screen and (min-width: 1399px) and (max-width: 6000px) {
 
   .navbar-brand img {
-    height: 100px !important;
-    width: 100px !important;
+    /* height: 100px !important; */
+    width: 160px !important;
   }
 }
+ /* ///nav logo */
 
 @media only screen and (min-width: 1399px) and (max-width: 6000px) {
     .graduate-events .content-items .image img{

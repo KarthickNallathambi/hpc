@@ -1,30 +1,30 @@
 <!doctype html>
-<html lang="zxx">
-    
+<html lang="en">
+
 <head>
-        <!-- Required meta tags -->
-        <meta charset="utf-8">
-        <meta name="viewport" content="width=device-width, initial-scale=1, shrink-to-fit=no">
+    <!-- Required meta tags -->
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1, shrink-to-fit=no">
+    <meta name="robots" content="index, follow">
 
-        <!-- Links of CSS files -->
-        <link rel="stylesheet" href="assets/css/aos.css">
-        <link rel="stylesheet" href="assets/css/bootstrap.min.css">
-        <link rel="stylesheet" href="assets/css/boxicons.min.css">
-        <link rel="stylesheet" href="assets/css/owl.carousel.min.css">
-        <link rel="stylesheet" href="assets/css/flaticon.css">
-        <link rel="stylesheet" href="assets/css/magnific-popup.min.css">
-        <link rel="stylesheet" href="assets/css/style.css">
-        <link rel="stylesheet" href="assets/css/header.css">
-        <link rel="stylesheet" href="assets/css/responsive.css">
-        <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
-
-
-        <title>Hindusthan Educational Institution</title>
-        <link rel="icon" type="image/png" href="assets/karthick/hindusthan_logo.png">
+    <!-- Links of CSS files -->
+    <link rel="stylesheet" href="assets/css/aos.css">
+    <link rel="stylesheet" href="assets/css/bootstrap.min.css">
+    <link rel="stylesheet" href="assets/css/boxicons.min.css">
+    <link rel="stylesheet" href="assets/css/owl.carousel.min.css">
+    <link rel="stylesheet" href="assets/css/flaticon.css">
+    <link rel="stylesheet" href="assets/css/magnific-popup.min.css">
+    <link rel="stylesheet" href="assets/css/style.css">
+    <link rel="stylesheet" href="assets/css/header.css">
+    <link rel="stylesheet" href="assets/css/responsive.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
 
 
-        <style>
+    <title>Hindusthan Polytechnic College</title>
+    <link rel="icon" type="image/png" href="assets/hindusthan_images/hindusthan_logo.png">
 
+
+    <style>
         .news-ticker {
             background: #002a54;
             margin-top: 50px;
@@ -33,14 +33,16 @@
             border-bottom: 1px solid #eee;
             overflow: hidden;
             /* position: relative; */
-            color:#fff;
+            color: #fff;
 
         }
+
         .news-ticker-container {
             white-space: nowrap;
             overflow: hidden;
             width: 100%;
         }
+
         .news-ticker-content {
             display: inline-block;
             white-space: nowrap;
@@ -48,390 +50,521 @@
             animation: ticker 80s linear infinite;
             will-change: transform;
         }
+
         .news-ticker-content:hover {
             animation-play-state: paused;
         }
+
         .news-ticker-item {
             display: inline-block;
             margin-right: 50px;
         }
+
         @keyframes ticker {
-            0% { transform: translate3d(0, 0, 0); }
-            100% { transform: translate3d(-100%, 0, 0); }
+            0% {
+                transform: translate3d(0, 0, 0);
+            }
+
+            100% {
+                transform: translate3d(-100%, 0, 0);
+            }
+        }
+    </style>
+
+
+    <style>
+        :root {
+            --teal: #0e9aa4;
+            --accent: #f4b400;
+            --text: #07202a;
+            --muted: #f5f7f8;
+            --container-max: 1200px;
         }
 
-        
-        </style>
-    </head>
-    <body>
+        /* Layout */
+        .founder-banner {
+            padding: 18px 12px;
+            background: #fff;
+        }
 
-        <!-- preloader -->
-        <div class="preloader-container" id="preloader">
-            <div class="preloader-dot"></div>
-            <div class="preloader-dot"></div>
-            <div class="preloader-dot"></div>
-            <div class="preloader-dot"></div>
-            <div class="preloader-dot"></div>
-        </div>
-        <!-- preloader -->
+        .founder-banner .container {
+            max-width: var(--container-max);
+            margin: 0 auto;
+        }
 
-        <!-- Start Top Navbar Area -->
-        <div class="top-area">
-            <div class="container-fluid">
-                <div class="row">
-                    <div class="col-lg-5 col-12 col-xm-12">
-                        <div class="top-left-items">
-                            <ul>
-                                <li><i class='bx bxs-time'></i> Mon - Sat : 9:00 AM - 06:00 PM</li>
-                                <li><i class='bx bxs-envelope'></i> <a href="mailto:info@hindusthan.net">contact : info@hindusthan.net</a></li>
-                            </ul>
-                        </div>
-                    </div>
-                    <div class="col-lg-7 col-12 col-xm-12">
-                        <div class="top-right-items">
-                            <ul>
-                                <li><i class='bx bxs-map'></i> <a href='contact-us.html'>Visit Us</a></li>
-                                <li><a href='student-activities.html'>Students</a></li>
-                                 <li><a href='alumni.php'>Alumni</a></li>
-                                <li><a href='the-campus-experience.html'>Visitors</a></li>
-                                <li><a href='education.html'>Media</a></li>
-                            </ul>
-                        </div>
-                    </div>
-                </div>
-            </div>
-        </div>
-        <!-- End Top Navbar Area -->
+        /* Card */
+        .founder-card {
+            display: flex;
+            gap: 20px;
+            align-items: center;
+            background: var(--teal);
+            border-radius: 4px;
+            overflow: hidden;
+            box-shadow: 0 6px 20px rgba(0, 0, 0, 0.08);
+        }
 
-        <!-- Start Navbar Area Start -->
-       <div class="navbar-area" id="navbar">
+        /* Photo */
+        .founder-photo {
+            flex: 0 0 140px;
+            /* fixed width on desktop */
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            padding: 8px 12px;
+            background: linear-gradient(180deg, rgba(0, 0, 0, 0.04), rgba(255, 255, 255, 0.02));
+        }
+
+        .founder-photo img {
+            display: block;
+            width: 120px;
+            height: 120px;
+            object-fit: cover;
+            border-radius: 4px;
+            border: 4px solid rgba(255, 255, 255, 0.08);
+        }
+
+        /* Content */
+        .founder-content {
+            padding: 18px 26px;
+            color: #fff;
+            flex: 1;
+        }
+
+        .super-title {
+            margin: 0 0 6px 0;
+            font-family: "Poppins", sans-serif;
+            font-size: 16px;
+            letter-spacing: 0.6px;
+            font-weight: 700;
+            display: flex;
+            align-items: center;
+            gap: 12px;
+        }
+
+        /* vertical accent bar left of title */
+        .accent-bar {
+            display: inline-block;
+            width: 6px;
+            height: 22px;
+            background: var(--accent);
+            border-radius: 2px;
+            margin-right: 6px;
+        }
+
+        /* quote and name */
+        .quote {
+            margin: 6px 0 6px 0;
+            font-family: "Sarabun", sans-serif;
+            font-size: 15px;
+            font-weight: 500;
+            color: rgba(255, 255, 255, 0.95);
+            line-height: 1.3;
+        }
+
+        .name {
+            margin: 0;
+            font-size: 13px;
+            color: rgba(255, 255, 255, 0.9);
+            font-weight: 600;
+            margin-top: 6px;
+        }
+
+        /* small decorative left padding to mirror image in design */
+        .founder-card::before {
+            content: "";
+            width: 6px;
+            background: transparent;
+            display: block;
+        }
+
+        /* Responsive: stack on small screens */
+        @media (max-width:800px) {
+            .founder-card {
+                flex-direction: row;
+            }
+
+            .founder-photo {
+                flex: 0 0 110px;
+                padding: 8px;
+            }
+
+            .founder-photo img {
+                width: 90px;
+                height: 90px;
+            }
+
+            .founder-content {
+                padding: 14px;
+            }
+
+            .super-title {
+                font-size: 15px;
+            }
+
+            .quote {
+                font-size: 14px;
+            }
+        }
+
+        /* Mobile: image above text for very small widths */
+        @media (max-width:480px) {
+            .founder-card {
+                flex-direction: column;
+                align-items: stretch;
+                text-align: center;
+            }
+
+            .founder-photo {
+                order: 0;
+                padding: 14px;
+                background: transparent;
+            }
+
+            .founder-photo img {
+                width: 120px;
+                height: 120px;
+                margin: 0 auto;
+            }
+
+            .founder-content {
+                padding: 16px 12px 20px;
+            }
+
+            .super-title {
+                justify-content: center;
+            }
+
+            .accent-bar {
+                height: 20px;
+            }
+        }
+    </style>
+    <style>
+        @keyframes floatImage {
+            0% {
+                transform: translateY(0px);
+            }
+
+            50% {
+                transform: translateY(-15px);
+            }
+
+            100% {
+                transform: translateY(0px);
+            }
+        }
+    </style>
+
+
+</head>
+
+<body>
+
+    <!-- preloader -->
+    <div class="preloader-container" id="preloader">
+        <div class="preloader-dot"></div>
+        <div class="preloader-dot"></div>
+        <div class="preloader-dot"></div>
+        <div class="preloader-dot"></div>
+        <div class="preloader-dot"></div>
+    </div>
+    <!-- preloader -->
+
+    <!-- Start Navbar Area Start -->
+    <div class="navbar-area style-2" id="navbar">
         <div class="container-fluid">
             <nav class="navbar navbar-expand-lg">
                 <a class='navbar-brand' href='index.html'>
-                    <img class="logo-light" src="assets/karthick/hindusthan_logo.png" style="height: 50%; width: 50%;" alt="logo">
+
+                    <img class="logo-light logo-responsive" src="assets/hpc/logo/polytechnic_logo.png"
+                        style="height:auto !important; width:auto !important; max-height:50px;">
+
+
+                    <!-- <img class="logo-light" src="assets/hindusthan_images/hindusthan_logo.png" style="height: 50%; width: 50%;"
+                        alt="logo"> -->
+
+                    <img class="logo-dark" src="assets/hpc/logo/polytechnic_logo.png" alt="logo">
+
+
+                    <!-- <img class="logo-light" src="assets/hindusthan_images/hect.png"  alt="logo">
+                    <img class="logo-dark" src="assets/hindusthan_images/hect.png"  alt="logo"> -->
+
                 </a>
-                  <a class="navbar-toggler" data-bs-toggle="offcanvas" href="#navbarOffcanvas" role="button" aria-controls="navbarOffcanvas">
+
+                <a class="navbar-toggler" data-bs-toggle="offcanvas" href="#navbarOffcanvas" role="button"
+                    aria-controls="navbarOffcanvas">
                     <i class='bx bx-menu'></i>
                 </a>
                 <div class="collapse navbar-collapse justify-content-between">
                     <ul class="navbar-nav ms-auto">
+
+                        <!-- Home -->
                         <li class="nav-item">
-                            <a class='nav-link' href='index.html'>
-                                Home
-                            </a>
+                            <a class='nav-link' href='index.html'>Home</a>
                         </li>
+
+                        <!-- About -->
                         <li class="nav-item">
-                            <a href="javascript:void(0)" class="dropdown-toggle nav-link active">
-                                Pages
-                            </a>
+                            <a href="javascript:void(0)" class="dropdown-toggle nav-link active">About</a>
                             <ul class="dropdown-menu">
                                 <li class="nav-item"><a class='nav-link active' href='about-us.html'>About Us</a></li>
-                                <li class="nav-item"><a class='nav-link' href='news-and-blog.php'>News and Blog</a></li>
-                                <li class="nav-item"><a class='nav-link' href='blog-details.php'>Blog Details</a></li>
+                                <li class="nav-item"><a class='nav-link' href='news-and-blog.php'>News &amp; Blog</a>
+                                </li>
                                 <li class="nav-item"><a class='nav-link' href='alumni.php'>Alumni</a></li>
                             </ul>
                         </li>
+
+                        <!-- Courses -->
                         <li class="nav-item">
-                            <a href="javascript:void(0)" class="dropdown-toggle nav-link">
-                                Academics
-                            </a>
+                            <a href="javascript:void(0)" class="dropdown-toggle nav-link">Courses</a>
                             <ul class="dropdown-menu">
-                                <li class="nav-item"><a class='nav-link' href='academics.html'>Academics</a></li>
-                                <li class="nav-item"><a class='nav-link' href='undergraduate.html'>Undergraduate</a></li>
-                                <li class="nav-item"><a class='nav-link' href='graduate.html'>Graduate</a></li>
-                                <li class="nav-item"><a class='nav-link' href='education.html'>Education</a></li>
-                             </ul>
-                        </li>
-                        <li class="nav-item">
-                            <a href="javascript:void(0)" class="dropdown-toggle nav-link">
-                                Admissions
-                            </a>
-                             <ul class="dropdown-menu">
+                                <li class="nav-item"><a class='nav-link' href='courses.html'>Courses</a></li>
                                 <li class="nav-item"><a class='nav-link' href='how-to-apply.html'>How to Apply</a></li>
-                                <li class="nav-item"><a class='nav-link' href='https://apply.hindusthan.net/' target="_blank">Admissions</a></li>
-                                <li class="nav-item"><a class='nav-link' href='https://apply.hindusthan.net/arts-and-science' target="_blank">Arts & Science-Form</a></li>
-                                <li class="nav-item"><a class='nav-link' href='https://apply.hindusthan.net/engineering-form' target="_blank">Engineering-Form</a></li>
-                                <li class="nav-item"><a class='nav-link' href='financial-aid.html'>Financial Aid</a></li>
+                                <li class="nav-item"><a class='nav-link' href='https://admission.hindusthan.net/'
+                                        target="_blank">Apply Now</a></li>
+                                <li class="nav-item"><a class='nav-link' href='financial-aid.html'>Financial Aid</a>
+                                </li>
                             </ul>
                         </li>
-                         
+
+                        <!-- Campus Life -->
                         <li class="nav-item">
-                            <a href="javascript:void(0)" class="dropdown-toggle nav-link">
-                                College Life
-                            </a>
+                            <a href="javascript:void(0)" class="dropdown-toggle nav-link">Campus Life</a>
                             <ul class="dropdown-menu">
                                 <li class="nav-item"><a class='nav-link' href='college-life.html'>College Life</a></li>
-                                <li class="nav-item"><a class='nav-link' href='the-campus-experience.html'>The Campus Experience</a></li>
-                                <li class="nav-item"><a class='nav-link' href='fitness-athletics.html'>Fitness & Athletics</a></li>
-                                <li class="nav-item"><a class='nav-link' href='support-guidance.html'>Support & Guidance</a></li>
-                                <li class="nav-item"><a class='nav-link' href='student-activities.html'>Student Activities</a></li>
+                                <li class="nav-item"><a class='nav-link' href='the-campus-experience.html'>Campus
+                                        Experience</a></li>
+                                <li class="nav-item"><a class='nav-link' href='fitness-athletics.html'>Fitness &amp;
+                                        Athletics</a></li>
+                                <li class="nav-item"><a class='nav-link' href='support-guidance.html'>Support &amp;
+                                        Guidance</a></li>
+                                <li class="nav-item"><a class='nav-link' href='student-activities.html'>Student
+                                        Activities</a></li>
                             </ul>
                         </li>
+
+                        <!-- Reports -->
                         <li class="nav-item">
-                            <a class='nav-link' href='contact-us.html'>
-                                Contact
-                            </a>
+                            <a class='nav-link' href='reports.html' target="_blank">Reports</a>
                         </li>
+
+                        <!-- Contact -->
+                        <li class="nav-item">
+                            <a class='nav-link' href='http://ecampus.hicet.ac.in/ecampus/online_payments'
+                                target="_blank">Online Fees Payment</a>
+                        </li>
+                        <li class="nav-item">
+                            <a class='nav-link' href='contact-us.php'>Contact</a>
+                        </li>
+
                     </ul>
                     <div class="others-option d-flex align-items-center">
                         <div class="option-item">
                             <div class="nav-btn">
-                                <a class='default-btn' href='contact-us.html'>Admission Us</a>
+                                <a class='default-btn' href='https://admission.hindusthan.net/'
+                                    target="_blank">Admission</a>
                             </div>
                         </div>
-                     </div>
+                    </div>
                 </div>
             </nav>
         </div>
-       </div>
-       <!-- End Navbar Area Start -->
+    </div>
+    <!-- End Navbar Area Start -->
 
-        <!-- Start Responsive Navbar Area -->
-        <div class="responsive-navbar offcanvas offcanvas-end" data-bs-backdrop="static" tabindex="-1" id="navbarOffcanvas">
-            <div class="offcanvas-header">
-                <a class='logo d-inline-block' href='index.html'>
-                    <img class="logo-light" src="assets/karthick/hindusthan_logo.png" style="height: 50%; width: 50%;" alt="logo">
-                </a>
-                <button type="button" class="btn-close" data-bs-dismiss="offcanvas" aria-label="Close"></button>
+    <!-- Start Responsive Navbar Area -->
+    <div class="responsive-navbar offcanvas offcanvas-end" data-bs-backdrop="static" tabindex="-1" id="navbarOffcanvas">
+        <div class="offcanvas-header">
+            <a class='logo d-inline-block' href='index.html'>
+                <img class="logo-light" src="assets/hpc/logo/polytechnic_logo.png" alt="logo">
+            </a>
+            <button type="button" class="btn-close" data-bs-dismiss="offcanvas" aria-label="Close"></button>
+        </div>
+        <div class="offcanvas-body">
+            <div class="accordion" id="navbarAccordion">
+
+                <!-- Home -->
+                <div class="accordion-item">
+                    <a class='accordion-link without-icon' href='index.html'>Home</a>
+                </div>
+
+                <!-- About -->
+                <div class="accordion-item">
+                    <button class="accordion-button active" type="button" data-bs-toggle="collapse"
+                        data-bs-target="#mob-about" aria-expanded="true" aria-controls="mob-about">
+                        About
+                    </button>
+                    <div id="mob-about" class="accordion-collapse collapse show" data-bs-parent="#navbarAccordion">
+                        <div class="accordion-body">
+                            <div class="accordion">
+                                <div class="accordion-item"><a class='accordion-link active' href='about-us.html'>About
+                                        Us</a></div>
+                                <div class="accordion-item"><a class='accordion-link' href='news-and-blog.php'>News
+                                        &amp; Blog</a></div>
+                                <div class="accordion-item"><a class='accordion-link' href='alumni.php'>Alumni</a></div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Courses -->
+                <div class="accordion-item">
+                    <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse"
+                        data-bs-target="#mob-courses" aria-expanded="false" aria-controls="mob-courses">
+                        Courses
+                    </button>
+                    <div id="mob-courses" class="accordion-collapse collapse" data-bs-parent="#navbarAccordion">
+                        <div class="accordion-body">
+                            <div class="accordion">
+                                <div class="accordion-item"><a class='accordion-link' href='courses.html'>Courses</a>
+                                </div>
+                                <div class="accordion-item"><a class='accordion-link' href='how-to-apply.html'>How to
+                                        Apply</a></div>
+                                <div class="accordion-item"><a class='accordion-link'
+                                        href='https://admission.hindusthan.net/' target="_blank">Apply Now</a></div>
+                                <div class="accordion-item"><a class='accordion-link'
+                                        href='financial-aid.html'>Financial Aid</a></div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Campus Life -->
+                <div class="accordion-item">
+                    <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse"
+                        data-bs-target="#mob-campus" aria-expanded="false" aria-controls="mob-campus">
+                        Campus Life
+                    </button>
+                    <div id="mob-campus" class="accordion-collapse collapse" data-bs-parent="#navbarAccordion">
+                        <div class="accordion-body">
+                            <div class="accordion">
+                                <div class="accordion-item"><a class='accordion-link' href='college-life.html'>College
+                                        Life</a></div>
+                                <div class="accordion-item"><a class='accordion-link'
+                                        href='the-campus-experience.html'>Campus Experience</a></div>
+                                <div class="accordion-item"><a class='accordion-link'
+                                        href='fitness-athletics.html'>Fitness &amp; Athletics</a></div>
+                                <div class="accordion-item"><a class='accordion-link'
+                                        href='support-guidance.html'>Support &amp; Guidance</a></div>
+                                <div class="accordion-item"><a class='accordion-link'
+                                        href='student-activities.html'>Student Activities</a></div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Reports -->
+                <div class="accordion-item">
+                    <a class='accordion-link without-icon' href='reports.html' target="_blank">Reports</a>
+                </div>
+
+                <!-- Contact -->
+                <div class="accordion-item">
+                    <a class='accordion-link without-icon' href='http://ecampus.hicet.ac.in/ecampus/online_payments'
+                        target="_blank">Online Fees Payment</a>
+                </div>
+                <div class="accordion-item">
+                    <a class='accordion-link without-icon' href='contact-us.php'>Contact</a>
+                </div>
+
             </div>
-            <div class="offcanvas-body">
-                <div class="accordion" id="navbarAccordion">
-                    <div class="accordion-item">
-                        <a class='accordion-link without-icon' href='index.html'>
-                            Home
-                        </a>
-                    </div>                    
-                    <div class="accordion-item">
-                        <button class="accordion-button collapsed active" type="button" data-bs-toggle="collapse" data-bs-target="#collapseTwo" aria-expanded="false" aria-controls="collapseTwo">
-                            Pages
-                        </button>
-                        <div id="collapseTwo" class="accordion-collapse collapse" data-bs-parent="#navbarAccordion">
-                            <div class="accordion-body">
-                                <div class="accordion" id="navbarAccordion8">
-                                    <div class="accordion-item">
-                                        <a class='accordion-link active' href='about-us.html'>
-                                            About Us
-                                        </a>
-                                    </div>
-                                    <div class="accordion-item">
-                                        <a class='accordion-link' href='news-and-blog.php'>
-                                            News and Blog
-                                        </a>
-                                    </div>
-                                    <div class="accordion-item">
-                                        <a class='accordion-link' href='blog-details.php'>
-                                            Blog Details
-                                        </a>
-                                    </div>
-                                    <div class="accordion-item">
-                                        <a class='accordion-link' href='alumni.php'>
-                                            Alumni
-                                        </a>
-                                    </div>
-                                </div>
-                            </div>
-                        </div>
-                    </div>
-                    <div class="accordion-item">
-                        <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#collapseThree" aria-expanded="false" aria-controls="collapseThree">
-                            Academics
-                        </button>
-                        <div id="collapseThree" class="accordion-collapse collapse" data-bs-parent="#navbarAccordion">
-                            <div class="accordion-body">
-                                <div class="accordion" id="navbarAccordion30">
-                                    <div class="accordion-item">
-                                        <a class='accordion-link' href='academics.html'>
-                                            Academics
-                                        </a>
-                                    </div>
-                                    <div class="accordion-item">
-                                        <a class='accordion-link' href='undergraduate.html'>
-                                            Undergraduate
-                                        </a>
-                                    </div>
-                                    <div class="accordion-item">
-                                        <a class='accordion-link' href='graduate.html'>
-                                            Graduate
-                                        </a>
-                                    </div>
-                                    <div class="accordion-item">
-                                        <a class='accordion-link' href='education.html
-'>
-                                            Education
 
-                                        </a>
-                                    </div>
-  
-                                </div>
-                            </div>
-                        </div>
-                    </div>
-                    <div class="accordion-item">
-                        <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#collapseFour" aria-expanded="false" aria-controls="collapseFour">
-                            Admissions
-                        </button>
-                        <div id="collapseFour" class="accordion-collapse collapse" data-bs-parent="#navbarAccordion">
-                            <div class="accordion-body">
-                                <div class="accordion" id="navbarAccordion31">
-                                    <div class="accordion-item">
-                                        <a class='accordion-link' href='how-to-apply.html'>
-                                            How to Apply
-                                        </a>
-                                    </div>
+            <div class="offcanvas-contact-info">
+                <h4>Contact Info</h4>
+                <ul class="contact-info list-style">
+                    <li><i class="bx bxs-envelope"></i><a href="mailto:info@hindusthan.net">info@hindusthan.net</a></li>
+                    <li><i class="bx bxs-time"></i>
+                        <p>Mon - Sat : 9:00 AM - 06:00 PM</p>
+                    </li>
+                </ul>
+                <ul class="social-profile list-style">
+                    <li><a href="https://www.facebook.com/Hindusthan.College.Coimbatore" target="_blank"><i
+                                class='bx bxl-facebook'></i></a></li>
+                    <li><a href="https://www.instagram.com/hindusthancolleges" target="_blank"><i
+                                class='bx bxl-instagram'></i></a></li>
+                    <li><a href="https://www.linkedin.com/company/hindusthanedu/" target="_blank"><i
+                                class='bx bxl-linkedin'></i></a></li>
+                </ul>
+            </div>
 
-                                    <div class="accordion-item">
-                                        <a class='accordion-link' href='https://apply.hindusthan.net/' target="_blank">
-                                            Admissions
-                                        </a>
-                                    </div>
-                                    <div class="accordion-item">
-                                        <a class='accordion-link' href='https://apply.hindusthan.net/arts-and-science' target="_blank">
-                                            Arts & Science-Form
-                                        </a>
-                                    </div>
-                                    <div class="accordion-item">
-                                        <a class='accordion-link' href='https://apply.hindusthan.net/engineering-form' target="_blank">
-                                            Engineering-Form
-                                        </a>
-                                    </div>
-                                    <div class="accordion-item">
-                                        <a class='accordion-link' href='financial-aid.html'>
-                                            Financial Aid
-                                        </a>
-                                    </div>
-                                    
-                                </div>
-                            </div>
-                        </div>
-                    </div>
-                      
-                    <div class="accordion-item">
-                        <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#collapseSix" aria-expanded="false" aria-controls="collapseSix">
-                            College Life
-                        </button>
-                        <div id="collapseSix" class="accordion-collapse collapse" data-bs-parent="#navbarAccordion">
-                            <div class="accordion-body">
-                                <div class="accordion" id="navbarAccordion40">
-                                    <div class="accordion-item">
-                                        <a class='accordion-link' href='college-life.html'>
-                                            College Life
-                                        </a>
-                                    </div>
-                                    <div class="accordion-item">
-                                        <a class='accordion-link' href='the-campus-experience.html'>
-                                            The Campus Experience
-                                        </a>
-                                    </div>
-                                    <div class="accordion-item">
-                                        <a class='accordion-link' href='fitness-athletics.html'>
-                                            Fitness &amp; Athletics
-                                        </a>
-                                    </div>
-                                    <div class="accordion-item">
-                                        <a class='accordion-link' href='support-guidance.html'>
-                                            Support &amp; Guidance
-                                        </a>
-                                    </div>
-                                    <div class="accordion-item">
-                                        <a class='accordion-link' href='student-activities.html'>
-                                            Student Activities
-                                        </a>
-                                    </div>
-                                </div>
-                            </div>
-                        </div>
-                    </div>
-                    <div class="accordion-item">
-                        <a class='accordion-link without-icon' href='contact-us.html'>
-                            Contact Us
-                        </a>
-                    </div>
+            <div class="offcanvas-other-options">
+                <div class="option-item">
+                    <a class='default-btn' href='https://admission.hindusthan.net/' target="_blank">Admission</a>
                 </div>
-                <div class="offcanvas-contact-info">
-                    <h4>Contact Info</h4>
-                    <ul class="contact-info list-style">
-                        <li>
-                            <i class="bx bxs-envelope"></i>
-                            <a href="mailto:info@hindusthan.net">contact : info@hindusthan.net</a>
-                        </li>
-                        <li>
-                            <i class="bx bxs-time"></i>
-                           <p>Mon - Sat : 9:00 AM - 06:00 PM</p>
-                        </li>
-                    </ul>
-                    <ul class="social-profile list-style">
-                        <li><a href="https://www.facebook.com/Hindusthan.College.Coimbatore" target="_blank"><i class='bx bxl-facebook'></i></a></li>
-                        <li><a href="https://www.instagram.com/hindusthancolleges" target="_blank"><i class='bx bxl-instagram'></i></a></li>
-                        <li><a href="https://www.linkedin.com/company/hindusthanedu/" target="_blank"><i class='bx bxl-linkedin' ></i></a></li>
-                    </ul>
-                </div>
-                <div class="offcanvas-other-options">
-                     <div class="option-item">
-                        <a class='default-btn' href='https://apply.hindusthan.net/' target="_blank">Admission</a>
-                    </div>
+            </div>
+
+        </div>
+    </div>
+    <!-- End Responsive Navbar Area -->
+
+
+    <!-- Start Section Banner Area -->
+    <div class="section-banner bg-1">
+        <div class="container">
+            <div class="banner-spacing">
+                <div class="section-info">
+                    <h2 data-aos="fade-zoom-in" data-aos-delay="100">About Us</h2>
+                    <p data-aos="fade-zoom-in" data-aos-delay="200">Hindusthan Education Trust is guided by a dedicated
+                        and experienced management team committed to delivering quality education and holistic
+                        development.</p>
                 </div>
             </div>
         </div>
-        <!-- End Responsive Navbar Area -->
+    </div>
+    <!-- End Section Banner Area -->
 
- 
-        <!-- Start Section Banner Area -->
-        <div class="section-banner bg-1">
-            <div class="container">
-                <div class="banner-spacing">
-                    <div class="section-info">
-                        <h2 data-aos="fade-zoom-in" data-aos-delay="100">About Us</h2>
-                        <p data-aos="fade-zoom-in" data-aos-delay="200">Hindusthan Education Trust is guided by a dedicated and experienced management team committed to delivering quality education and holistic development.</p>
-                    </div>
-                </div>
+
+    <!-- Start News Ticker Area -->
+    <div class="news-ticker ptb-100">
+        <div class="container">
+            <div class="news-ticker-container">
+                <div class="news-ticker-content" id="newsTicker"></div>
             </div>
         </div>
-        <!-- End Section Banner Area -->
+    </div>
+    <!-- End News Ticker Area -->
 
 
-        <!-- Start News Ticker Area -->
-        <div class="news-ticker ptb-100">
-            <div class="container">
-                <div class="news-ticker-container">
-                    <div class="news-ticker-content" id="newsTicker"></div>
-                </div>
-            </div>
-        </div>
-        <!-- End News Ticker Area -->
-
-      
-        <!-- Start About Us Area -->
-        <div class="about-us-area ptb-100">
-            <div class="container">
-                <div class="row align-items-center">
-                    <div class="col-lg-5 col-md-12">
-                        <div class="text-content" data-aos="fade-up" data-aos-delay="100">
-                            <div class="sub-title">
-                                <i class='bx bxs-graduation'></i> <p>About the Trust</p>
-                            </div>
-                             <h3 class="title-anim">A Legacy of Excellence in Education</h3>
-                            <p class="title-anim" style="text-align: justify;">Hindusthan Educational and Charitable Trust (HECT) established in the year 1992 with a vision to serve the poor & needy of the society. This realization embarked the journey of HECT - in 1998 with the establishment of Hindusthan College of Arts & Science (HICAS), one of the finest Arts & Science college in Tamilnadu which remains the flagship institute of the group.</p>
-                            <a class='default-btn' href='contact-us.html'>Contact-us</a>
+    <!-- Start About Us Area -->
+    <div class="about-us-area pt-100">
+        <div class="container">
+            <div class="row align-items-center">
+                <div class="col-lg-5 col-md-12">
+                    <div class="text-content" data-aos="fade-up" data-aos-delay="100">
+                        <div class="sub-title">
+                            <i class='bx bxs-graduation'></i>
+                            <p>About the Trust</p>
                         </div>
+                        <h3 class="title-anim">A Legacy of Excellence in Education</h3>
+                        <p class="title-anim" style="text-align: justify;">Hindusthan Educational and Charitable Trust
+                            (HECT) established in the year 1992 with a vision to serve the poor & needy of the society.
+                            This realization embarked the journey of HECT - in 1998 with the establishment of Hindusthan
+                            College of Arts & Science (HICAS), one of the finest Arts & Science college in Tamilnadu
+                            which remains the flagship institute of the group.</p>
+                        <a class='default-btn' href='contact-us.php'>Contact-us</a>
                     </div>
+                </div>
 
-                    <div class="col-lg-7">
-                        <div class="row justify-content-end">
-                            <!-- <div class="col-lg-6 col-sm-6 col-md-6">
+                <div class="col-lg-7">
+                    <div class="row justify-content-end">
+                        <!-- <div class="col-lg-6 col-sm-6 col-md-6">
                                 <div class="content" data-aos="fade-right" data-aos-delay="100">
                                 <img src="assets/img/all-img/about-image.png" alt="image">
                                 </div>
                             </div> -->
-                            <div class="col-lg-10 col-sm-12 col-md-12" >
-                                <div class="notice-content" data-aos="fade-right" data-aos-delay="200" style="border-radius: 30px 50px 30px 50px;">
-                                    <i class='bx bxs-quote-left'></i>
-                                    <h4 class="title-anim">Knowledge Beyond Boundaries</h4>
-                                    <p class="title-anim">“With a commitment to fostering academic excellence, professional competence, and ethical values, HECT has transformed the educational landscape of Tamil Nadu by establishing a wide network of institutions that offer diverse programs ranging from school to postgraduate and doctoral levels.".</p>
-                                    <div class="author-info">
-                                        <!-- <span>Shri. T. S. R. Khannaiyann</span> -->
-                                        <h5>Shri. T. S. R. Khannaiyann</h5>
-                                        <p>Founder & Chairman</p>
-                                    </div>
+                        <div class="col-lg-10 col-sm-12 col-md-12">
+                            <div class="notice-content" data-aos="fade-right" data-aos-delay="200"
+                                style="border-radius: 30px 50px 30px 50px;">
+                                <i class='bx bxs-quote-left'></i>
+                                <h4 class="title-anim">Knowledge Beyond Boundaries</h4>
+                                <p class="title-anim">“With a commitment to fostering academic excellence, professional
+                                    competence, and ethical values, HECT has transformed the educational landscape of
+                                    Tamil Nadu by establishing a wide network of institutions that offer diverse
+                                    programs ranging from school to postgraduate and doctoral levels.".</p>
+                                <div class="author-info">
+                                    <!-- <span>Shri. T. S. R. Khannaiyann</span> -->
+                                    <h5>Shri. T. S. R. Khannaiyann</h5>
+                                    <p>Founder & Chairman</p>
                                 </div>
                             </div>
                         </div>
@@ -439,396 +572,1212 @@
                 </div>
             </div>
         </div>
-        <!-- End About Us Area -->
+    </div>
+    <!-- End About Us Area -->
 
-        <!-- Start Academics Area -->
-        <div class="academics-area bg-color-1 ptb-100" >
-            <div class="container">
-                <div class="section-title" data-aos="fade-up" data-aos-delay="100">
-                    <div class="sub-title">
-                        <i class='bx bxs-graduation'></i> <p>Academics</p>
+    <!-- Start About Us Area -->
+    <div class="about-us-area pt-100 ">
+        <div class="container">
+            <div class="row align-items-center">
+                <div class="col-lg-7">
+                    <div class="row justify-content-end">
+                        <div class="col-lg-12 col-sm-12 col-md-12">
+                            <div class="content" data-aos="zoom-in-up" data-aos-delay="300"
+                                style="position:relative;text-align:center;">
+
+                                <img src="assets/hpc/image/trust.png" alt="image" style="max-width:100%;height:auto;
+                                            filter:drop-shadow(0 15px 30px rgba(0,0,0,.15));
+                                            animation:floatImage 1.5s ease-in-out infinite;">
+                            </div>
+                        </div>
+
                     </div>
-                    <h2>Where Excellence Meets Opportunity</h2>
                 </div>
-                <div class="row justify-content-center">
-                    <div class="col-lg-4 col-sm-6 col-md-6">
-                        <div class="academics-item" data-aos="fade-up" data-aos-delay="100">
-                            <img src="assets/img/icon/education-1.png" alt="icon">
-                            <h4>Education Services</h4>
-                            <p>Hindusthan Education Trust (HECT) offers education from school to research levels, emphasizing academic excellence, innovation, and industry-ready, value-based learning.</p>
-                            <a href='the-campus-experience.html'>Learn More <i class='bx bx-right-arrow-alt'></i></a>
+                <div class="col-lg-5 col-md-12">
+                    <div class="text-content" data-aos="fade-in" data-aos-delay="300">
+
+                        <div class="sub-title">
+                            <p>Why Choose Hindusthan?</p>
                         </div>
-                    </div>
-                    <div class="col-lg-4 col-sm-6 col-md-6">
-                        <div class="academics-item active" data-aos="fade-up" data-aos-delay="200">
-                            <img src="assets/img/icon/education-2.png" alt="icon">
-                            <h4>International Hubs</h4>
-                            <p>HECT’s International Hubs offer global exposure through student exchange, joint research, internships, and international certifications.</p>
-                            <a href='the-campus-experience.html'>Learn More <i class='bx bx-right-arrow-alt'></i></a>
+
+                        <h3 class="title-anim">Empowering Future Leaders Through Quality Education</h3>
+
+                        <div class="about-features">
+
+                            <div class="feature-item">
+                                <i class='bx bxs-graduation'></i>
+                                <div>
+                                    <h5>25+ Years of Educational Excellence</h5>
+                                    <p>Since 1992, Hindusthan Educational and Charitable Trust has been shaping future
+                                        leaders through world-class education, innovation, and academic excellence.</p>
+                                </div>
+                            </div>
+
+                            <div class="feature-item">
+                                <i class='bx bxs-award'></i>
+                                <div>
+                                    <h5>Transforming Lives Through Quality Education</h5>
+                                    <p>Committed to empowering students with knowledge, skills, and values that create
+                                        successful careers and meaningful contributions to society.</p>
+                                </div>
+                            </div>
+
                         </div>
+
+
+
                     </div>
-                    <div class="col-lg-4 col-sm-6 col-md-6">
-                        <div class="academics-item" data-aos="fade-up" data-aos-delay="300">
-                            <img src="assets/img/icon/education-3.png" alt="icon">
-                            <h4>Bachelor’s and Master’s</h4>
-                            <p>HECT offers UG and PG programs in engineering, science, arts, commerce, management, and pharmacy with a focus on academic and industry excellence.</p>
-                            <a href='the-campus-experience.html'>Learn More <i class='bx bx-right-arrow-alt'></i></a>
+                </div>
+
+
+            </div>
+        </div>
+    </div>
+    <!-- End About Us Area -->
+
+
+
+
+    <!-- Start Events Area 2 -->
+    <div class="events-area-2 pt-100">
+        <div class="container">
+            <div class="section-title section-title-2" data-aos="fade-up" data-aos-delay="100">
+                <div class="sub-title">
+                    <p>Management</p>
+                </div>
+                <h3>Hindusthan Educational Institutions<br></h3>
+                <h6>
+                    Coimbatore - 641028,
+                    Tamil Nadu </h6>
+
+            </div>
+
+
+            <div class="event lg" data-aos="fade-up" data-aos-delay="100">
+                <div class="content">
+                    <div style="flex: 1 1 100px; padding: 20px; text-align: center; box-sizing: border-box;">
+                        <img src="assets/hindusthan_images/Khannaiyann_sir1.png" alt="image"
+                            style="max-width: 100%; height: auto; border-radius: 10px;">
+                    </div>
+                    <div class="text">
+                        <div class="tag">Founder & Chairman</div>
+                        <h2><a href='#'>Shri. T. S. R. Khannaiyann</a></h2>
+                        <!-- <span>October 06, 2024</span> -->
+                        <p>Shri T. S. R. Khannaiyann, Founder & Chairman of HET, is a visionary industrialist who
+                            established the Trust in 1992 to provide quality education. Today, it serves over 22,000
+                            students across diverse fields.</p>
+                        <div class="link"><a href='#'><i class='bx bx-link-external'></i></a></div>
+                    </div>
+                </div>
+            </div>
+            <hr>
+
+            <div class="event lg " data-aos="fade-up" data-aos-delay="100">
+                <div class="content active">
+                    <!-- Text Section -->
+                    <div class="text">
+                        <div class="tag">Managing Trustee</div>
+                        <h2><a href='#'>Smt. T. R. K Sarasuwathi</a></h2>
+                        <p>
+                            Smt. T. R. K. Sarasuwathi is the Managing Trustee of Hindusthan Education Trust. She plays a
+                            key role in the Trust’s growth and social initiatives, focusing on education, welfare, and
+                            community development.
+                        </p>
+                        <div class="link"><a href='#'><i class='bx bx-link-external'></i></a></div>
+                    </div>
+                    <!-- Image Section -->
+                    <div style="flex: 1 1 100px; padding: 20px; text-align: center; box-sizing: border-box;">
+                        <img src="assets/hindusthan_images/saraswathi_mam1.png" alt="image"
+                            style="max-width: 100%; height: auto; border-radius: 10px;">
+                    </div>
+
+
+                </div>
+            </div>
+
+            <hr>
+            <div class="event lg" data-aos="fade-up" data-aos-delay="100">
+                <div class="content">
+                    <!-- Image Section -->
+                    <div style="flex: 1 1 100px; padding: 20px; text-align: center; box-sizing: border-box;">
+                        <img src="assets/hindusthan_images/priya_mam1.png" alt="image"
+                            style="max-width: 100%; height: auto; border-radius: 10px;">
+                    </div>
+
+                    <div class="text">
+                        <div class="tag">Executive Trustee & Secretary</div>
+                        <h2><a href='#'>Dr. K. Priya</a></h2>
+                        <!-- <span>October 06, 2024</span> -->
+                        <p>Dr. K. Priya is the Executive Trustee & Secretary of Hindusthan Education Trust. She oversees
+                            daily operations, manages multiple institutions, and drives academic excellence and
+                            innovation.</p>
+                        <div class="link"><a href='#'><i class='bx bx-link-external'></i></a></div>
+                    </div>
+                </div>
+            </div>
+
+            <hr>
+            <div class="event lg" data-aos="fade-up" data-aos-delay="100">
+                <div class="content">
+
+                    <div class="text">
+                        <div class="tag">Trustee</div>
+                        <h2><a href='#'>ER. K. Sakthivel</a></h2>
+                        <!-- <span>October 06, 2024</span> -->
+                        <p>Er. K. Sakthivel is a Trustee of Hindusthan Education Trust. An engineering graduate, he
+                            plays a key role in managing and expanding the Trust’s educational institutions, ensuring
+                            quality education and growth.</p>
+                        <div class="link"><a href='#'><i class='bx bx-link-external'></i></a></div>
+                    </div>
+
+                    <!-- Image Section -->
+                    <div style="flex: 1 1 100px; padding: 20px; text-align: center; box-sizing: border-box;">
+                        <img src="assets/hindusthan_images/sakthivel_sir1.png" alt="image"
+                            style="max-width: 100%; height: auto; border-radius: 10px;">
+                    </div>
+                </div>
+            </div>
+
+
+
+        </div>
+    </div>
+    <!-- End Events Area 2 (Management) -->
+
+    <!-- ========================================== -->
+    <!-- Start Principal Message Area               -->
+    <!-- ========================================== -->
+    <div class="principal-message-area pb-100 bg-f9f9f9">
+        <div class="container">
+            <div class="section-title" data-aos="fade-up" data-aos-delay="100">
+                <div class="sub-title">
+                    <p>Leadership</p>
+                </div>
+                <h3>Principal's Message</h3>
+            </div>
+            <div class="row align-items">
+
+                <!-- Principal Image Section -->
+                <div class="col-lg-4 col-md-12">
+                    <div class="principal-image" data-aos="fade-up" data-aos-delay="100">
+                        <img src="assets/hpc/principal/image.png" alt="Er. & Prof.S.Kokilavani">
+                    </div>
+                </div>
+
+                <!-- Principal Content Section -->
+                <div class="col-lg-8 col-md-12">
+                    <div class="principal-content" data-aos="fade-up" data-aos-delay="100">
+                        <h4 class="mb-4" style="color: var(--mainColor, #e8501a); margin-top: 15px;">I welcome all to
+                            Hindusthan Polytechnic College the Modern Temple of Learning!</h4>
+
+                        <p>At the very outset, I extend a hearty welcome to those of you desirous of joining our 'fold',
+                            I also consider it my duty to familiarize you about our vision <strong>“ INITIATE, INNOVATE,
+                                INCULCATE ”</strong>.</p>
+
+                        <p>In fact, our mission is very clearly reflected in our vision, viz <em>"TO EDUCATE THE STUDENT
+                                COMMUNITY BOTH BY THEORY AND PRACTICE TO FIT IN WITH SOCIETY AND TO CONQUER TOMORROW'S
+                                TECHNOLOGY AT GLOBAL LEVEL WITH HUMAN VALUES THROUGH OUR DEDICATED TEAM."</em></p>
+
+                        <p>It is a matter of abiding joy in witnessing a gradual success of our institute. After its
+                            inception in 2010, the institute has been growing at a pace necessary for providing young
+                            and promising engineers who can work competitively, innovatively and offer engineering
+                            services on global fronts.</p>
+
+                        <p>Learning is a continuous process at HPC. The faculties also keep them upgraded through
+                            research and consultancy projects.</p>
+
+                        <p>At HPC, we believe in overall personality development, confidence building, and enhancing
+                            communication skills. In addition to moulding, the young brains to achieve academic
+                            excellence, the institute lays equal emphasis on social responsibility. Accordingly, on one
+                            hand when thrust is given on technical activities like seminars, guest lectures,
+                            conferences, workshops, industrial visits etc., on another hand students are motivated to do
+                            social services like organizing blood donation camp, helping the poor or orphanages etc.</p>
+
+                        <p>Student Chapters like IE, ISTE, etc. have also been formed to encourage the students to
+                            interact with the outside technical fraternity to keep them updated about the ongoing
+                            technical innovations.</p>
+
+                        <p>HPC has also framed a Vibrant Training and Placement cell which has close linkages with
+                            industries. Placement of students for industry training/projects through this cell has been
+                            benefiting students to a great extent.</p>
+
+                        <p>We are committed to provide Quality Education to enable the Student Community to achieve
+                            academic and professional excellence .We endeavor to upgrade the real time academic
+                            competencies of students and educators through continual training, motivation and active
+                            involvement.</p>
+
+                        <p>Thank you for your interest in HPC, a community of committed management, dedicated faculty,
+                            staff and motivated students.</p>
+
+                        <div class="principal-courses mt-4 mb-4">
+                            <ul class="row">
+                                <!-- <li class="col-md-6"><i class='bx bx-check-circle'></i> Diploma in Automobile Engineering</li> -->
+                                <!-- <li class="col-md-6"><i class='bx bx-check-circle'></i> Diploma in Civil Engineering</li> -->
+                                <li class="col-md-6"><i class='bx bx-check-circle'></i> Diploma in Computer Science
+                                    Engineering</li>
+                                <li class="col-md-6"><i class='bx bx-check-circle'></i> Diploma in Electrical and
+                                    Electronics Engineering</li>
+                                <li class="col-md-6"><i class='bx bx-check-circle'></i> Diploma in Electronics and
+                                    Communication Engineering</li>
+                                <!-- <li class="col-md-6"><i class='bx bx-check-circle'></i> Diploma in Mechanical Engineering</li> -->
+                            </ul>
+                        </div>
+
+                        <p>In a nutshell, I feel elated to state that all our students, on completion of their tenure in
+                            our group of institutions are moulded into capable citizens of tomorrow thereby, fulfilling
+                            the needs of their parents, society and above all, represent their nation at global level.
+                            It is only when they achieve this target do we sit back and fondly reminisce over our
+                            achievements and beyond doubt also be spurred to perform still better.</p>
+
+                        <p>Let me once again welcome you into our fold and hope you will also utilize this prized
+                            opportunity to its fullest extent to finally emerge as one among the brightest stars in the
+                            horizon of success.</p>
+
+                        <p>Wishing you all the best and hope you have a pleasant and memorable tenure in our midst.</p>
+
+                        <div class="principal-signature mt-4">
+                            <h5 style="color: #111827; font-weight: 700;">Er. & Prof.S.Kokilavani</h5>
+                            <span style="color: #6b7280;">Principal</span>
                         </div>
                     </div>
                 </div>
             </div>
         </div>
-        <!-- End Academics Area -->
-       
+    </div>
+    <!-- End Principal Message Area -->
+    <!-- ========================================== -->
+    <!-- ========================================== -->
+    <!-- Start Principal Profile Area               -->
+    <!-- ========================================== -->
+    <div class="principal-profile-area ptb-100 position-relative">
 
-           <!-- Start Events Area 2 -->
-        <div class="events-area-2 pt-100">
+        <!-- Top Curve Shape -->
+        <div class="custom-shape-divider-top">
+            <svg data-name="Layer 1" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 120"
+                preserveAspectRatio="none">
+                <path d="M0,0 C300,100 900,100 1200,0 L1200,0 L0,0 Z" class="shape-fill"></path>
+            </svg>
+        </div>
+
+        <div class="container" style="position: relative; z-index: 2; margin-top: 40px; margin-bottom: 40px;">
+            <div class="section-title text-center" data-aos="fade-up" data-aos-delay="100">
+                <div class="sub-title">
+                    <p style="color: #f1f1f1 !important;">Leadership</p>
+                </div>
+                <h3 style="color: #fff !important;">Principal Profile</h3>
+            </div>
+
+            <div class="row justify-content-center mt-5">
+                <div class="col-lg-10">
+                    <div class="profile-content-box" data-aos="fade-up" data-aos-delay="200">
+                        <p>She obtained her Diploma (ECE) from Ayya Nadar Janaki Ammal Polytechnic College Sivakasi, and
+                            B.E (ECE) from Regional Engineering College (Presently NIT), Tiruchirrapalli. She also
+                            completed her M.E.(Embedded systems) from Anna University Tiruchy and pursuing Ph.D Research
+                            work in the area of wireless sensor Networks from Anna university, Chennai. She has finished
+                            her M.Sc information Technology in Alagappa University, Karaikudi. She has put in more than
+                            27 years of teaching experience in various colleges and in which 5 years as principal. Has
+                            published many papers in reputed Journals and Conferences and guided more than 60 diploma
+                            Projects and 10 B.Sc and M.Sc.projects.</p>
+
+                        <p>She has attended more than 15 Seminars, FDP’s, Workshops and Conferences and has organized by
+                            NITTR,CIICP, and coordinated more than 12 programmes which includes National Conferences and
+                            AICTE sponsored Seminars, taken position as Convenor in SNS college of Engineering and
+                            technology. She has held Academic position as syllabus framing committee in autonomous
+                            polytechnic college.</p>
+
+                        <p>She is a life member in Indian Society of Technical Education and Member in Indian society of
+                            Electronics and communication Engineers. She got best polytechnic faculty award and
+                            principal award from whole Tamilnadu which was conducted by Nehru Group of Institutions.</p>
+
+                        <p>She has also commendable achievements during her tenure as Placement Head, successfully
+                            trained and placed many students besides developing number of MoU’s with leading corporates.
+                            She has coordinated Canada India Institutional Cooperation Project (CIICP) and Pradan Mandri
+                            Kowsal Vikash Yojana scheme (PMKVY). She has conducted many Motivational program and got
+                            best motivator institution award from Lions Club Coimbatore.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- Bottom Curve Shape -->
+        <div class="custom-shape-divider-bottom">
+            <svg data-name="Layer 1" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 120"
+                preserveAspectRatio="none">
+                <path d="M0,120 C300,20 900,20 1200,120 L1200,120 L0,120 Z" class="shape-fill"></path>
+            </svg>
+        </div>
+    </div>
+    <!-- End Principal Profile Area -->
+    <!-- ========================================== -->
+
+
+    <!-- ========================================== -->
+    <!-- Start Vision & Mission Area                -->
+    <!-- ========================================== -->
+    <div class="vision-mission-area pb-100">
+        <div class="container">
+            <div class="section-title" data-aos="fade-up" data-aos-delay="100">
+                <div class="sub-title">
+                    <p>Our Core Principles</p>
+                </div>
+                <h3>Vision &amp; Mission</h3>
+            </div>
+
+            <div class="row">
+                <!-- Vision -->
+                <div class="col-lg-6 col-md-12 mb-4">
+                    <div class="vm-card" data-aos="fade-up" data-aos-delay="100">
+                        <div class="vm-icon">
+                            <i class='bx bx-bullseye'></i>
+                        </div>
+                        <h4>Our Vision</h4>
+                        <p class="vm-highlight">INITIATE, INNOVATE, INCULCATE</p>
+                        <p>Hindusthan Group of Educational Institutions pursues a philosophy of perpetual acquisition of
+                            knowledge. Apart from academic curriculum, equally important is our policy to provide value
+                            based education and to bring out the hidden potentials in students that equip them to
+                            approach life with optimism.</p>
+                    </div>
+                </div>
+
+                <!-- Mission -->
+                <div class="col-lg-6 col-md-12 mb-4">
+                    <div class="vm-card" data-aos="fade-up" data-aos-delay="200">
+                        <div class="vm-icon">
+                            <i class='bx bx-rocket'></i>
+                        </div>
+                        <h4>Our Mission</h4>
+                        <p>Instructions end in class-room, not education. Learning is a phenomenon which goes on
+                            forever, and so does our relationship with our students. We, at HINDUSTHAN believe not only
+                            in educating the students, but also grooming characters thus building the Nation.</p>
+                        <p style="margin-top: 10px;">Ever since the inception, our aim has been to provide world-class
+                            facilities and infrastructure in Education and Learning. We firmly believe in leading and
+                            not merely following the lot. Setting new trends, introducing innovative training
+                            methodologies and guiding our students toward the Road to Success is what we sincerely aim
+                            at.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+    <!-- End Vision & Mission Area -->
+    <!-- ========================================== -->
+
+    <!-- ========================================== -->
+    <!-- Start Our Values Area                      -->
+    <!-- ========================================== -->
+    <div class="our-values-area ptb-100 bg-f8fbff">
+        <div class="container">
+            <div class="section-title text-center" data-aos="fade-up" data-aos-delay="100">
+                <div class="sub-title">
+                    <p>What Drives Us</p>
+                </div>
+                <h3 style="color: #fff !important">Our Values</h3>
+            </div>
+
+            <div class="row justify-content-center mt-5">
+                <!-- Value 1 -->
+                <div class="col-lg-4 col-md-6 mb-4">
+                    <div class="value-box" data-aos="fade-up" data-aos-delay="100">
+                        <div class="value-icon"><i class='bx bx-briefcase-alt-2'></i></div>
+                        <h5>Industry Collaboration</h5>
+                        <p>Collaboration with industries for effective industry institution interaction.</p>
+                    </div>
+                </div>
+                <!-- Value 2 -->
+                <div class="col-lg-4 col-md-6 mb-4">
+                    <div class="value-box" data-aos="fade-up" data-aos-delay="200">
+                        <div class="value-icon"><i class='bx bx-medal'></i></div>
+                        <h5>Academic Zeal</h5>
+                        <p>Zeal to excel in academic and activities.</p>
+                    </div>
+                </div>
+                <!-- Value 3 -->
+                <div class="col-lg-4 col-md-6 mb-4">
+                    <div class="value-box" data-aos="fade-up" data-aos-delay="300">
+                        <div class="value-icon"><i class='bx bx-line-chart'></i></div>
+                        <h5>Career Enhancement</h5>
+                        <p>Additional employment and career enhancement programs along with regular process/course
+                            works.</p>
+                    </div>
+                </div>
+                <!-- Value 4 -->
+                <div class="col-lg-4 col-md-6 mb-4">
+                    <div class="value-box" data-aos="fade-up" data-aos-delay="400">
+                        <div class="value-icon"><i class='bx bx-buildings'></i></div>
+                        <h5>Consultancy Services</h5>
+                        <p>Consultancy &amp; industrial services for industry &amp; business establishments.</p>
+                    </div>
+                </div>
+                <!-- Value 5 -->
+                <div class="col-lg-4 col-md-6 mb-4">
+                    <div class="value-box" data-aos="fade-up" data-aos-delay="500">
+                        <div class="value-icon"><i class='bx bx-bulb'></i></div>
+                        <h5>Entrepreneurship</h5>
+                        <p>Entrepreneurial development programs.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+    <!-- End Our Values Area -->
+    <!-- ========================================== -->
+    <!-- ========================================== -->
+    <!-- Start Quality Objectives Area              -->
+    <!-- ========================================== -->
+    <div class="quality-objectives-area pt-100 pb-70">
+        <div class="container">
+            <div class="section-title text-center" data-aos="fade-up" data-aos-delay="100">
+                <div class="sub-title">
+                    <p>Our Goals</p>
+                </div>
+                <h3>Quality Objectives</h3>
+            </div>
+
+            <div class="row justify-content-center mt-5">
+                <!-- Objective 1 -->
+                <div class="col-lg-6 col-md-12 mb-4">
+                    <div class="qo-card" data-aos="fade-up" data-aos-delay="100">
+                        <div class="qo-icon"><i class='bx bx-target-lock'></i></div>
+                        <div class="qo-content">
+                            <p>To be oriented towards achieving professional growth of our students by providing need
+                                based education of higher relevance to the country’s progress in the field of
+                                Engineering &amp; Technology.</p>
+                        </div>
+                    </div>
+                </div>
+                <!-- Objective 2 -->
+                <div class="col-lg-6 col-md-12 mb-4">
+                    <div class="qo-card" data-aos="fade-up" data-aos-delay="200">
+                        <div class="qo-icon"><i class='bx bx-book-reader'></i></div>
+                        <div class="qo-content">
+                            <p>To endeavor to create a highly congenial learning environment conductive to academic and
+                                research pursuits.</p>
+                        </div>
+                    </div>
+                </div>
+                <!-- Objective 3 -->
+                <div class="col-lg-6 col-md-12 mb-4">
+                    <div class="qo-card" data-aos="fade-up" data-aos-delay="300">
+                        <div class="qo-icon"><i class='bx bx-user-pin'></i></div>
+                        <div class="qo-content">
+                            <p>To ensure the whole-sided development of personality along with academic achievements by
+                                organizing activities to develop character, leadership qualities and communication
+                                skills to our students.</p>
+                        </div>
+                    </div>
+                </div>
+                <!-- Objective 4 -->
+                <div class="col-lg-6 col-md-12 mb-4">
+                    <div class="qo-card" data-aos="fade-up" data-aos-delay="600">
+                        <div class="qo-icon"><i class='bx bx-network-chart'></i></div>
+                        <div class="qo-content">
+                            <p>To organize National and State level symposia, conferences and seminars to help the
+                                faculty and students to keep pace with the latest development in the field of Science,
+                                Technology &amp; Management.</p>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Objective 5 -->
+                <div class="col-lg-6 col-md-12 mb-4">
+                    <div class="qo-card" data-aos="fade-up" data-aos-delay="500">
+                        <div class="qo-icon"><i class='bx bx-award'></i></div>
+                        <div class="qo-content">
+                            <p>To provide all the required academic facilities and freedom to the faculty to develop
+                                them professionally and to provide faculty development programs to hone their skills and
+                                talents and thus become better and proficient instructors.</p>
+                        </div>
+                    </div>
+                </div>
+                <!-- Objective 6 -->
+                <div class="col-lg-6 col-md-12 mb-4">
+                    <div class="qo-card" data-aos="fade-up" data-aos-delay="400">
+                        <div class="qo-icon"><i class='bx bx-chalkboard'></i></div>
+                        <div class="qo-content">
+                            <p>To embed the institution with qualified, experienced and highly committed set of faculty
+                                crowned with a missionary zeal and single-minded devotion towards guiding the students
+                                beyond the text books into the realism of advanced study, inculcating in them the
+                                attitude of inquisitive nature.</p>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Quality Policy -->
+                <div class="col-lg-12 mt-4">
+                    <div class="quality-policy-card" data-aos="fade-up" data-aos-delay="500">
+                        <div class="qp-icon"><i class='bx bxs-quote-alt-left'></i></div>
+                        <h4>Quality Policy</h4>
+                        <p>Hindusthan Polytechnic College is committed to achieve recognition as an “get the best in
+                            everything” Education/ Ethics/ Excellence and “experience the excellence” by consistently
+                            providing quality education in the fields of Engineering and Technology with professionals
+                            by consistently providing quality education in the fields of Engineering, Technology &amp;
+                            Management with professionalism and global outlook ensuring continuous improvement.</p>
+                        <div class="qp-icon-right"><i class='bx bxs-quote-alt-right'></i></div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+    <!-- End Quality Objectives Area -->
+    <!-- ========================================== -->
+
+
+
+    <!-- ACCREDITATIONS AND RECOGNITIONS  Start-->
+    <div class="about-us-area">
+        <div class="container">
+
+            <div class="section-title p-100" data-aos="fade-up" data-aos-delay="100">
+                <div class="sub-title">
+                    <p>RECOGNITIONS</p>
+                </div>
+                <h3>Our Prestigious Accreditations</h2>
+            </div>
+            <!-- ACCREDITATIONS AND RECOGNITIONS -->
+            <section class="accreditations-section" data-aos="fade-up" data-aos-delay="100">
+                <div class="container">
+
+                    <!-- Heading -->
+                    <div class="accreditations-heading">
+                        <span class="accent-bar"></span>
+                        <h2>ACCREDITATIONS AND RECOGNITIONS</h2>
+                    </div>
+
+                    <!-- Grid -->
+                    <div class="accreditations-grid" data-aos="fade-up" data-aos-delay="100">
+                        <!-- 1 -->
+                        <div class="accreditation-card">
+                            <img src="assets/images/accreditations/naac_logo.png" alt="NAAC A++">
+                            <p>NAAC A++, CGPA 3.66 (Second Cycle, 2023).</p>
+                        </div>
+
+                        <!-- 2 -->
+                        <div class="accreditation-card">
+                            <img src="assets/images/accreditations/iso.png" alt="ISO 9001:2015">
+                            <p>ISO 9001:2015 Quality Management Certification (TÜV Rheinland).</p>
+                        </div>
+
+                        <!-- 3 -->
+                        <div class="accreditation-card">
+                            <img src="assets/images/accreditations/aicte.png" alt="AICTE">
+                            <p>AICTE Approval for Engineering / Technology Programs.</p>
+                        </div>
+
+                        <!-- 4 -->
+                        <div class="accreditation-card">
+                            <img src="assets/images/accreditations/nba.png" alt="NBA">
+                            <p>NBA Accreditation for Select UG Engineering Programs.</p>
+                        </div>
+
+                        <!-- 5 -->
+                        <div class="accreditation-card">
+                            <img src="assets/images/accreditations/ugc.png" alt="UGC">
+                            <p>UGC 2(f) &amp; 12(B) Recognition.</p>
+                        </div>
+
+                        <!-- 6 -->
+                        <div class="accreditation-card">
+                            <img src="assets/images/accreditations/naac.png" alt="NAAC A Grade">
+                            <p>NAAC ‘A’ Grade (Valid up to 31-12-2025).</p>
+                        </div>
+
+                        <!-- 7 -->
+                        <div class="accreditation-card">
+                            <img src="assets/images/accreditations/ca.png" alt="Council of Architecture">
+                            <p>Council of Architecture (CoA) Approval for B.Arch.</p>
+                        </div>
+
+                        <!-- 8 -->
+                        <div class="accreditation-card">
+                            <img src="assets/images/accreditations/anna_university.png" alt="Anna University">
+                            <p>Anna University Affiliation (Architecture).</p>
+                        </div>
+
+                        <!-- 9 -->
+                        <div class="accreditation-card">
+                            <img src="assets/images/accreditations/cambridge.png" alt="Cambridge">
+                            <p>Cambridge International (CAIE) Curriculum Affiliation.</p>
+                        </div>
+
+                        <!-- 10 -->
+                        <div class="accreditation-card">
+                            <img src="assets/images/accreditations/tn.png" alt="Tamil Nadu State Board">
+                            <p>Tamil Nadu State Board (TNBHSE) Affiliation (Matriculation Higher Secondary).</p>
+                        </div>
+
+                        <!-- 11 -->
+                        <div class="accreditation-card">
+                            <img src="assets/images/accreditations/bharathiyar_university.png"
+                                alt="Bharathiar University">
+                            <p>Bharathiar University Affiliation (Arts &amp; Science, Science &amp; Commerce).</p>
+                        </div>
+                        <!-- 12 -->
+                        <div class="accreditation-card">
+                            <img src="assets/college_logos/ar11a_logo.png" alt="ISO 9001:2015">
+                            <p>ISO 9001:2015 Quality Management Certification (TÜV Rheinland).</p>
+                        </div>
+                    </div>
+                </div>
+            </section>
+        </div>
+    </div>
+
+
+
+    <!-- Start Ranking Ticker Section -->
+    <div class="activities-area pb-100">
+
+        <div class="ranking-ticker-section pb-100" data-aos="fade-up" data-aos-delay="100">
             <div class="container">
-                <div class="section-title section-title-2" data-aos="fade-up" data-aos-delay="100">
-                    <div class="sub-title">
-                        <p>Management</p>
+                <div class="section-title">
+                    <p>Excellence reflected in our achievements</p>
+                    <h2>Our Rankings & Recognition</h2>
+                </div>
+                <div class="ranking-ticker-wrapper">
+                    <div class="ranking-ticker">
+                        <!-- Original items -->
+                        <div class="ranking-item">
+                            <img src="assets/college_logos/naac_logo.png" alt="NAAC" class="rank-image">
+                            <div class="rank-content">
+                                <span class="rank-badge">NAAC A+</span>
+                                <span class="rank-text">Accredited Institutions</span>
+                            </div>
+                        </div>
+                        <div class="ranking-item">
+                            <img src="assets/college_logos/nirf_logo.png" alt="NIRF" class="rank-image">
+                            <div class="rank-content">
+                                <span class="rank-badge">NIRF Ranked</span>
+                                <span class="rank-text">Top Engineering College</span>
+                            </div>
+                        </div>
+                        <div class="ranking-item">
+                            <img src="assets/college_logos/ar11a_logo.png" alt="ISO" class="rank-image">
+                            <div class="rank-content">
+                                <span class="rank-badge">ISO 9001:2015</span>
+                                <span class="rank-text">Certified Institutions</span>
+                            </div>
+                        </div>
+                        <div class="ranking-item">
+                            <img src="assets/college_logos/inovation_logo.png" alt="Education World" class="rank-image">
+                            <div class="rank-content">
+                                <span class="rank-badge">5 Star</span>
+                                <span class="rank-text">Rating by Education World</span>
+                            </div>
+                        </div>
+                        <div class="ranking-item">
+                            <img src="assets/college_logos/25+.png" alt="Education World" class="rank-image">
+                            <div class="rank-content">
+                                <span class="rank-badge">25 years</span>
+                                <span class="rank-text">Legacy of Education</span>
+                            </div>
+                        </div>
+                        <!-- Cloned items for seamless loop -->
+                        <div class="ranking-item">
+                            <img src="assets/college_logos/naac_logo.png" alt="NAAC" class="rank-image">
+                            <div class="rank-content">
+                                <span class="rank-badge">NAAC A+</span>
+                                <span class="rank-text">Accredited Institutions</span>
+                            </div>
+                        </div>
+                        <div class="ranking-item">
+                            <img src="assets/college_logos/nirf_logo.png" alt="NIRF" class="rank-image">
+                            <div class="rank-content">
+                                <span class="rank-badge">NIRF Ranked</span>
+                                <span class="rank-text">Top Engineering College</span>
+                            </div>
+                        </div>
+                        <div class="ranking-item">
+                            <img src="assets/college_logos/ar11a_logo.png" alt="ISO" class="rank-image">
+                            <div class="rank-content">
+                                <span class="rank-badge">ISO 9001:2015</span>
+                                <span class="rank-text">Certified Institutions</span>
+                            </div>
+                        </div>
+                        <div class="ranking-item">
+                            <img src="assets/college_logos/inovation_logo.png" alt="Education World" class="rank-image">
+                            <div class="rank-content">
+                                <span class="rank-badge">5 Star</span>
+                                <span class="rank-text">Rating by Education World</span>
+                            </div>
+                        </div>
+                        <div class="ranking-item">
+                            <img src="assets/college_logos/25+.png" alt="Education World" class="rank-image">
+                            <div class="rank-content">
+                                <span class="rank-badge">25 years</span>
+                                <span class="rank-text">Legacy of Education</span>
+                            </div>
+                        </div>
                     </div>
-                    <h4>Hindusthan Educational Institutions,<br></h4><h6> Behind Nava India,
-                        Coimbatore - 641028,
-                        Tamil Nadu </h6>
-                    
+                </div>
+            </div>
+        </div>
+    </div>
+    <!-- End Ranking Ticker Section -->
+
+    <section class="counter-section " data-aos="fade-up" data-aos-delay="100">
+        <div class="container">
+            <!-- Center Banner -->
+            <div class="center-banner">
+                <h1>WHAT MAKES</h1>
+                <h1><span class="highlight">HINDUSTHAN</span> GREAT,</h1>
+                <h2>MAKES YOU GREAT?</h2>
+            </div>
+
+            <!-- Statistics Section -->
+            <div class="stats-container">
+                <!-- 20+ Scholarships -->
+                <div class="stat-box">
+                    <div class="stat-content">
+                        <div class="stat-number">
+                            <span class="plus-sign">+</span>
+                            <span class="counter" data-target="20">0</span>
+                        </div>
+                        <div class="stat-description">
+                            <p>Crore students<br>scholarships offered</p>
+                        </div>
+                    </div>
                 </div>
 
-        
-                <div class="event lg" data-aos="fade-up" data-aos-delay="100">
-                    <div class="content">
-                        <div style="flex: 1 1 100px; padding: 20px; text-align: center; box-sizing: border-box;">
-                            <img src="assets/karthick/Khannaiyann_sir1.png" alt="image" style="max-width: 100%; height: auto; border-radius: 10px;">
+                <!-- 25+ International -->
+                <div class="stat-box">
+                    <div class="stat-content">
+                        <div class="stat-number">
+                            <span class="plus-sign">+</span>
+                            <span class="counter" data-target="25">0</span>
                         </div>
-                        <div class="text">
-                            <div class="tag" >Founder & Chairman</div>
-                            <h2><a href='blog-details.php'>Shri. T. S. R. Khannaiyann</a></h2>
-                            <!-- <span>October 06, 2024</span> -->
-                            <p>Shri T. S. R. Khannaiyann, Founder & Chairman of HET, is a visionary industrialist who established the Trust in 1992 to provide quality education. Today, it serves over 22,000 students across diverse fields.</p>
-                            <div class="link"><a href='blog-details.php'><i class='bx bx-link-external'></i></a></div>
+                        <div class="stat-description">
+                            <p>International<br>collaboration</p>
                         </div>
                     </div>
                 </div>
-<hr>
 
-                <div class="event lg " data-aos="fade-up" data-aos-delay="100">
-                    <div class="content active"> 
-                        <!-- Text Section -->
-                        <div class="text">
-                            <div class="tag">Managing Trustee</div>
-                            <h2><a href='blog-details.php'>Smt. T. R. K Sarasuwathi</a></h2>
-                            <p >
-                            Smt. T. R. K. Sarasuwathi is the Managing Trustee of Hindusthan Education Trust. She plays a key role in the Trust’s growth and social initiatives, focusing on education, welfare, and community development.
+                <!-- 75+ Startups -->
+                <div class="stat-box">
+                    <div class="stat-content">
+                        <div class="stat-number">
+                            <span class="plus-sign">+</span>
+                            <span class="counter" data-target="75">0</span>
+                        </div>
+                        <div class="stat-description">
+                            <p>Start ups <br> Business </p>
+                        </div>
+                    </div>
+                </div>
+
+
+                <!-- 30+ Years -->
+                <div class="stat-box">
+                    <div class="stat-content">
+                        <div class="stat-number">
+                            <span class="plus-sign">+</span>
+                            <span class="counter" data-target="30">0</span>
+                        </div>
+                        <div class="stat-description">
+                            <p>Years of<br>Empowering Young Minds</p>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- 250+ Industrial Ideas -->
+                <div class="stat-box">
+                    <div class="stat-content">
+                        <div class="stat-number">
+                            <span class="plus-sign">+</span>
+                            <span class="counter" data-target="250">0</span>
+                        </div>
+                        <div class="stat-description">
+                            <p>Industrial Ideas<br>submitted for<br>industrial organization</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+
+
+    <!-- End About Us Area -->
+    <div class="about-us-area" data-aos="fade-up" data-aos-delay="100">
+        <div class="container">
+
+            <div class="section-title" data-aos="fade-up" data-aos-delay="100">
+                <div class="sub-title">
+                    <p>VALUES & EXCELLENCE</p>
+                </div>
+                <h3>The Vision of Smt. Sarasuwathi Kannaiyan</h3>
+            </div>
+            <!-- Saraswathi Kannaiyan Section (paste into the existing europe-tour markup) -->
+            <section class="europe-tour" aria-labelledby="saraswathi-heading">
+                <div class="wrap">
+                    <div class="tour-row">
+
+                        <!-- LEFT: headings + description + icons -->
+                        <!-- LEFT: headings + description + icons -->
+                        <div class="tour-left" aria-hidden="false">
+
+                            <h2 id="saraswathi-heading" class="tour-title">
+                                SMT. Sarasuwathi KANNAIYAN<br>
+                                <span class="accent">Guiding with Excellence, Inspiring Generations</span>
+                            </h2>
+
+                            <p class="tour-desc">
+                                Hindusthan Polytechnic College proudly celebrates the remarkable leadership and
+                                philanthropic vision of Smt. Sarasuwathi Kannaiyan. Her lifelong dedication to
+                                value-based
+                                education, discipline, compassion, and academic excellence continues to shape the
+                                identity and
+                                growth of HEI. Her guidance has empowered generations of students to discover their
+                                potential
+                                and become responsible global citizens.
                             </p>
-                            <div class="link"><a href='blog-details.php'><i class='bx bx-link-external'></i></a></div>
-                        </div>
-                        <!-- Image Section -->
-                        <div style="flex: 1 1 100px; padding: 20px; text-align: center; box-sizing: border-box;">
-                            <img src="assets/karthick/saraswathi_mam1.png" alt="image" style="max-width: 100%; height: auto; border-radius: 10px;">
-                        </div> 
 
-                        
-                    </div>
-                </div>
+                            <!-- ICONS -->
 
-<hr>
-                <div class="event lg" data-aos="fade-up" data-aos-delay="100">
-                    <div class="content">
-                          <!-- Image Section -->
-                        <div style="flex: 1 1 100px; padding: 20px; text-align: center; box-sizing: border-box;">
-                            <img src="assets/karthick/priya_mam1.png" alt="image" style="max-width: 100%; height: auto; border-radius: 10px;">
-                        </div> 
 
-                        <div class="text">
-                            <div class="tag">Executive Trustee & Secretary</div>
-                            <h2><a href='blog-details.php'>Dr. K. Priya</a></h2>
-                            <!-- <span>October 06, 2024</span> -->
-                            <p>Dr. K. Priya is the Executive Trustee & Secretary of Hindusthan Education Trust. She oversees daily operations, manages multiple institutions, and drives academic excellence and innovation.</p>
-                            <div class="link"><a href='blog-details.php'><i class='bx bx-link-external'></i></a></div>
-                        </div>
-                    </div>
-                </div>
-
-<hr>
-                <div class="event lg" data-aos="fade-up" data-aos-delay="100">
-                    <div class="content">
-
-                        <div class="text">
-                            <div class="tag">Trustee</div>
-                            <h2><a href='blog-details.php'>ER. K. Sakthivel</a></h2>
-                            <!-- <span>October 06, 2024</span> -->
-                            <p>Er. K. Sakthivel is a Trustee of Hindusthan Education Trust. An engineering graduate, he plays a key role in managing and expanding the Trust’s educational institutions, ensuring quality education and growth.</p>
-                            <div class="link"><a href='blog-details.php'><i class='bx bx-link-external'></i></a></div>
                         </div>
 
-                        <!-- Image Section -->
-                        <div style="flex: 1 1 100px; padding: 20px; text-align: center; box-sizing: border-box;">
-                            <img src="assets/karthick/sakthivel_sir1.png" alt="image" style="max-width: 100%; height: auto; border-radius: 10px;">
-                        </div> 
+                        <!-- RIGHT: portrait / collage -->
+                        <!-- <div class="tour-right" aria-hidden="false">
+                        <img src="assets/home/comman/mam_design.png" alt="Smt Saraswathi Kannaiyan portrait" class="tour-collage">
+                    </div> -->
+                        <div class="tour-right" aria-hidden="false">
+                            <img src="assets/home/comman/hindusthan_design.png" alt="Smt Saraswathi Kannaiyan portrait"
+                                class="tour-collage">
+                        </div>
+
                     </div>
                 </div>
+            </section>
 
+        </div>
+    </div>
+
+
+    <div class="about-us-area pb-100">
+        <div class="container">
+            <div class="row align-items-center">
+                <div class="col-lg-12 col-md-12">
+                    <div class="text-content" data-aos="fade-up" data-aos-delay="100">
+                        <div class="sub-title">
+                            <i class='bx bxs-graduation'></i>
+                            <p>About the Trust</p>
+                        </div>
+                        <h2 class="title-anim">A Legacy of Trust</h2>
+                        <p class="title-anim" style="text-align: justify;">&nbsp Hindusthan Educational and Charitable
+                            Trust (HECT) established in the year 1992 with a vision to serve the poor & needy of the
+                            society. This realization embarked the journey of HECT - in 1998 with the establishment of
+                            Hindusthan College of Arts & Science (HICAS), one of the finest Arts & Science college in
+                            Tamilnadu which remains the flagship institute of the group.
+
+                            An initial step taken by a great visionary Sri. T.S.R.Khannaiyann, who nurtured a strong
+                            conviction to provide the best of education to the society today has resulted in a strong
+                            educational realm. HINDUSTHAN Group today has best infrastructure facilities with the
+                            application of varied teaching methodology. With highly qualified and dedicated teachers,
+                            the group has grown leaps and bounds and will continue to do so looking for both horizontal
+                            and vertical growth patterns. Presently, we have more than 1000 teaching staff and almost
+                            more than 500 non teaching staff.
+                        </p>
+                        <P class="title-anim" style="text-align: justify;margin-top: 20px;">&nbsp Since 1998 HINDUSTHAN
+                            Group of Institutions have grown leaps and bounds and has had a strong impact in the field
+                            of education throughout the country. With more than 6 campuses hosting 11 Institutions in
+                            Coimbatore the HINDUSTHAN Group provides education in the fields of Engineering, Arts,
+                            Science, Para Medical, Food & Technology, Communication, Masters in Business Administration,
+                            Education and also School Education. Presently, more than 22000 students are pursuing
+                            various programs in all the institutions managed by the trust.
+
+                            <br>The Management has always stood by its commitment to the betterment of the student
+                            community and had at first established itself as a brand in the field of Education has
+                            reigned supreme with the ‘Life Time Education Achievement Award’ for giving back to society.
+                            The Management believes in quality and has set new trends/ innovative training methodology
+                            in all its Institutions that will assist students towards the road to success.
+                        </P>
+                        <P class="title-anim" style="text-align: justify;margin-top: 10px;">
+                            HINDUSTHAN Group believes in developing the overall personality of its students in order to
+                            create future responsible global citizens. Hence, imparting training is done based on the
+                            five principles of the HINDUSTHAN’s holistic development policy
+
+                            <br> &nbsp 1. To develop a spirit of inquiry and achieve Academic Excellence.
+
+                            <br> &nbsp 2. To inculcate a sense of discipline and character.
+
+                            <br> &nbsp 3. To develop a spirit of Social Commitment.
+
+                            <br> &nbsp 4. To promote a Culture of Peace in society.
+
+                            <br> &nbsp 5. To build a strong Industry – Institute Interface.
+
+
+                        </P>
+                        <P class="title-anim" style="text-align: justify;margin-top: 10px;">
+                            HINDUSTHAN has traversed the path of rapid development in education, along with the nation,
+                            often responding positively to changed needs and at times initiating significant changes. We
+                            have evolved in twenty-seven years by overcoming tough hurdles set more by limitations of
+                            thinking in that era, rather than lack of ability, to arrive at a point where we can explore
+                            the vastness of knowledge and possibilities on the global canvas.</p>
+                        <a class='default-btn' href='contact-us.php' style="align-items: center; ">Contact-us</a>
+                    </div>
+                </div>
 
 
             </div>
         </div>
+    </div>
 
 
-        <div class="about-us-area pb-100">
+
+    <!-- Start Subscribe Area -->
+    <div class="subscribe-area ptb-100">
+        <div class="container">
+            <div class="section-title" data-aos="fade-up" data-aos-delay="100">
+                <div class="sub-title">
+                    <i class='bx bxs-graduation'></i>
+                    <p>Subscribe to Our Newsletter</p>
+                </div>
+                <h2>Get the Latest hindusthan.net News Delivered to You Inbox</h2>
+            </div>
+
+            <div class="subscribe-btn text-center" data-aos="fade-up" data-aos-delay="100">
+                <a class="default-btn" href="https://admission.hindusthan.net/" target="_blank">Admission Open Now</a>
+            </div>
+        </div>
+    </div>
+    <!-- End Subscribe Area -->
+
+    <!-- Start Footer Area -->
+    <div class="footer-area">
+        <div class="footer-top-info pb-100">
+            <div class="content">
+                <div class="image">
+                    <img src="assets/hindusthan_images/hindusthan_logo.png" style="height: 80px;width: 80px;"
+                        alt="image">
+                </div>
+                <p>Hindusthan Polytechnic College, founded in 2010, offer quality education across diverse fields
+                    like engineering, science, arts, and management.</p>
+                <ul>
+                    <li><a href="https://www.facebook.com/Hindusthan.College.Coimbatore" target="_blank"><i
+                                class='bx bxl-facebook'></i></a></li>
+                    <li><a href="https://www.instagram.com/hindusthancolleges" target="_blank"><i
+                                class='bx bxl-instagram'></i></a></li>
+                    <li><a href="https://x.com/Hindusthanhce?t=cH1BisxThpHw8G_iyNXYDA&s=09"><i
+                                class='bx bxl-twitter'></i></a></li>
+                    <li><a href="https://www.linkedin.com/company/hindusthanedu/" target="_blank"><i
+                                class='bx bxl-linkedin-square'></i></a></li>
+                </ul>
+            </div>
+        </div>
+        <div class="footer-widget-info pt-100">
+            <div class="container">
+                <div class="row">
+                    <div class="col-lg-3 col-sm-6 col-md-6">
+                        <div class="footer-widget">
+                            <ul>
+                                <div>
+                                    <img class="logo-light logo-responsive-footer"
+                                        src="assets/college_logos/hindusthan_logo_white.png"
+                                        style="height:auto !important; width:auto !important; max-height:50px; margin-bottom: 20px; align-items: center;">
+                                </div>
+                                <p>City Campus, Nava India, Avinashi Road, Coimbatore - 641028 & Valley Campus, Pollachi
+                                    Highway, Coimbatore - 641032, Tamilnadu, India.</p>
+                                <div style="color: white;">
+                                    <i class="bx bxs-phone-call"></i> <a href="tel:+91 422 - 4440555"
+                                        style="color: white;"> +91 422 - 4440555</a>
+                                </div>
+                                <div style="color: white;">
+                                    <i class="bx bxs-phone-call"></i> <a href="tel:+91 80983 33333"
+                                        style="color: white;"> +91 80983 33333</a>
+                                </div>
+                                <div style="color: white;">
+                                    <i class="bx bxs-envelope"></i> <a href="mailto:info@hindusthan.net"
+                                        style="color: white;"> info@hindusthan.net</a>
+                                </div>
+
+                            </ul>
+                        </div>
+                    </div>
+                    <div class="col-lg-3 col-sm-6 col-md-6">
+                        <div class="footer-widget">
+                            <h4>Our Campus</h4>
+                            <ul>
+                                <li><a href='https://hicas.ac.in/' target="_blank"><i class='bx bx-chevron-right'></i>
+                                        Arts & Science</a></li>
+                                <li><a href='https://hicet.ac.in/' target="_blank"><i class='bx bx-chevron-right'></i>
+                                        Engineering & Technology</a></li>
+                                <li><a href='http://hit.edu.in/' target="_blank"><i class='bx bx-chevron-right'></i>
+                                        Institute of Technology</a></li>
+                                <li><a href='https://hindusthan.net/hce/' target="_blank"><i
+                                            class='bx bx-chevron-right'></i> College of Education</a></li>
+                                <li><a href='https://hsoa.ac.in/' target="_blank"><i class='bx bx-chevron-right'></i>
+                                        School of Architecture</a></li>
+                                <li><a href='https://hpc.ac.in/' target="_blank"><i class='bx bx-chevron-right'></i>
+                                        Polytechnic College</a></li>
+                                <li><a href='https://hindusthan.net/hschool/' target="_blank"><i
+                                            class='bx bx-chevron-right'></i> Hindusthan School</a></li>
+                                <li><a href='https://his.ac.in/' target="_blank"><i class='bx bx-chevron-right'></i>
+                                        International School</a></li>
+                                <li><a href='https://hindusthan.net/hichs/' target="_blank"><i
+                                            class='bx bx-chevron-right'></i> College of Health Science</a></li>
+                                <li><a href='https://www.hindusthan.net/hicon/' target="_blank"><i
+                                            class='bx bx-chevron-right'></i> College of Nursing</a></li>
+                                <li><a href='https://hisac.ac.in/' target="_blank"><i class='bx bx-chevron-right'></i>
+                                        College of Science & Commerce</a></li>
+                                <li><a href='https://hice.ac.in/' target="_blank"><i class='bx bx-chevron-right'></i>
+                                        College of Engineering</a></li>
+                                <li><a href='https://www.dgct.ac.in/' target="_blank"><i
+                                            class='bx bx-chevron-right'></i>
+                                        College of Technology</a></li>
+                            </ul>
+                        </div>
+                    </div>
+                    <div class="col-lg-3 col-sm-6 col-md-6">
+                        <div class="footer-widget">
+                            <h4>Quick Links</h4>
+                            <ul>
+                                <li><a href='how-to-apply.html'><i class='bx bx-chevron-right'></i> Apply For
+                                        Admissions</a></li>
+                                <li><a href='about-us.html'><i class='bx bx-chevron-right'></i> About us</a></li>
+                                <li><a href='courses.html'><i class='bx bx-chevron-right'></i> Diploma Course</a></li>
+                                <li><a href='the-campus-experience.html'><i class='bx bx-chevron-right'></i> Campus
+                                        Experience</a></li>
+                            </ul>
+                        </div>
+                    </div>
+                    <div class="col-lg-3 col-sm-6 col-md-6">
+                        <div class="footer-widget">
+                            <h4>Location</h4>
+                            <ul>
+                                <div id="map" class="map-pd">
+                                    <iframe
+                                        src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3917.9499707763334!2d76.99568579999999!3d10.891406799999999!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x3ba85ab105b7ef67%3A0x259f9035cee132e0!2sHindusthan%20Polytechnic%20College!5e0!3m2!1sen!2sin!4v1779440716472!5m2!1sen!2sin"
+                                        width="600" height="450" style="border-radius:20px 20px 20px 20px;"
+                                        allowfullscreen="" loading="lazy"
+                                        referrerpolicy="no-referrer-when-downgrade"></iframe>
+                                </div>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+        <div class="copy-right-area style-2">
             <div class="container">
                 <div class="row align-items-center">
-                    <div class="col-lg-12 col-md-12">
-                        <div class="text-content" data-aos="fade-up" data-aos-delay="100">
-                            <div class="sub-title" >
-                                <i class='bx bxs-graduation'></i> <p >About the Trust</p>
-                            </div>
-                             <h2 class="title-anim" >A Legacy of Trust</h2>
-                            <p class="title-anim" style="text-align: justify;">&nbsp      Hindusthan Educational and Charitable Trust (HECT) established in the year 1992 with a vision to serve the poor & needy of the society. This realization embarked the journey of HECT - in 1998 with the establishment of Hindusthan College of Arts & Science (HICAS), one of the finest Arts & Science college in Tamilnadu which remains the flagship institute of the group.
-
-                                An initial step taken by a great visionary Sri. T.S.R.Khannaiyann, who nurtured a strong conviction to provide the best of education to the society today has resulted in a strong educational realm. HINDUSTHAN Group today has best infrastructure facilities with the application of varied teaching methodologies. With highly qualified and dedicated teachers, the group has grown leaps and bounds and will continue to do so looking for both horizontal and vertical growth patterns. Presently, we have more than 1000 teaching staff and almost more than 500 non teaching staff.
-                                </p>
-                                <P class="title-anim" style="text-align: justify;margin-top: 20px;">&nbsp       Since 1998 HINDUSTHAN Group of Institutions have grown leaps and bounds and has had a strong impact in the field of education throughout the country. With more than 6 campuses hosting 11 Institutions in Coimbatore the HINDUSTHAN Group provides education in the fields of Engineering, Arts, Science, Para Medical, Food & Technology, Communication, Masters in Business Administration, Education and also School Education. Presently, more than 22000 students are pursuing various programs in all the institutions managed by the trust.door
-                                Since 1998 HINDUSTHAN Group of Institutions have grown leaps and bounds and has had a strong impact in the field of education throughout the country. With more than 6 campuses hosting 11 Institutions in Coimbatore the HINDUSTHAN Group provides education in the fields of Engineering, Arts, Science, Para Medical, Food & Technology, Communication, Masters in Business Administration, Education and also School Education. Presently, more than 22000 students are pursuing various programs in all the institutions managed by the trust.
-                                
-                                <br>The Management has always stood by its commitment to the betterment of the student community and had at first established itself as a brand in the field of Education has reigned supreme with the ‘Life Time Education Achievement Award’ for giving back to society. The Management believes in quality and has set new trends/ innovative training methodologies in all its Institutions that will assist students towards the road to success.
-                               </P>
-                                <P class="title-anim" style="text-align: justify;margin-top: 10px;">
-                                HINDUSTHAN Group believes in developing the overall personality of its students in order to create future responsible global citizens. Hence, imparting training is done based on the five principles of the HINDUSTHAN’s holistic development policy
-                                
-                               <br> &nbsp 1. To develop a spirit of inquiry and achieve Academic Excellence.
-                                
-                               <br> &nbsp 2. To inculcate a sense of discipline and character.
-                                
-                               <br> &nbsp 3. To develop a spirit of Social Commitment.
-                                
-                               <br> &nbsp  4. To promote a Culture of Peace in society.
-                                
-                               <br> &nbsp  5. To build a strong Industry – Institute Interface.
-
-                               
-                               </P> 
-                               <P class="title-anim" style="text-align: justify;margin-top: 10px;">
-                              HINDUSTHAN has traversed the path of rapid development in education, along with the nation, often responding positively to changed needs and at times initiating significant changes. We have evolved in twenty-six years by overcoming tough hurdles set more by limitations of thinking in that era, rather than lack of ability, to arrive at a point where we can explore the vastness of knowledge and possibilities on the global canvas.</p>
-                            <a class='default-btn' href='contact-us.html' style="align-items: center; ">Contact-us</a>
+                    <div class="col-lg-4">
+                        <div class="cpr-left">
+                            <p style="font-size: 12.5px;">Design & Developed by<a href="https://novacodex.in/"
+                                    style="color: black;"> Hindusthan InfoTech </a></p>
                         </div>
                     </div>
+                    <div class="col-lg-8">
+                        <div class="cpr-right">
+                            <ul>
+                                <div class="cpr-left">
+                                    <p style="font-size: 15px;">Copyright© <a href="#">Hindusthan.net</a>, All rights
+                                        reserved.</p>
+                                </div>
 
-                    
-                </div>
-            </div>
-        </div>
-
-                
-
-        <!-- Start Subscribe Area -->
-        <div class="subscribe-area ptb-100">
-            <div class="container">
-                <div class="section-title" data-aos="fade-up" data-aos-delay="100">
-                    <div class="sub-title">
-                        <i class='bx bxs-graduation'></i> <p>Subscribe to Our Newsletter</p>
-                    </div>
-                    <h2>Get the Latest hindusthan.net News Delivered to You Inbox</h2>
-                </div>
-
-                <div class="subscribe-btn text-center" data-aos="fade-up" data-aos-delay="100">
-                    <a class="default-btn" href="#">Admission Open Now</a>
-                </div>
-            </div>
-        </div> 
-        <!-- End Subscribe Area -->
-
-        <!-- Start Footer Area -->
-        <div class="footer-area">
-            <div class="footer-top-info pb-100">
-                <div class="content">
-                    <div class="image">
-                        <img src="assets/karthick/hindusthan_logo.png" style="height: 80px;width: 80px;" alt="image">
-                    </div>
-                    <p>Hindusthan Educational Institutions, founded in 1992, offer quality education across diverse fields like engineering, science, arts, and management.</p>
-                    <ul>
-                        <li><a href="https://www.facebook.com/Hindusthan.College.Coimbatore" target="_blank"><i class='bx bxl-facebook'></i></a></li>
-                        <li><a href="https://www.instagram.com/hindusthancolleges" target="_blank"><i class='bx bxl-instagram'></i></a></li>
-                        <li><a href="https://www.twitter.com/"><i class='bx bxl-twitter'></i></a></li>
-                        <li><a href="https://www.linkedin.com/company/hindusthanedu/" target="_blank"><i class='bx bxl-linkedin-square'></i></a></li>
-                    </ul>
-                </div>
-            </div>
-            <div class="footer-widget-info ptb-100">
-                <div class="container">
-                    <div class="row">
-                        <div class="col-lg-3 col-sm-6 col-md-6">
-                            <div class="footer-widget">
-                                <h4>Campus Life</h4>
-                                <ul>
-                                    <p>City Campus, Nava India, Avinashi Road, Coimbatore - 641028 & Valley Campus, Pollachi Highway, Coimbatore - 641032, Tamilnadu, India.</p>
-                                        <div> 
-                                            <a href="tel:+91 422 - 4440555" style="color: #868786;">+91 422 - 4440555</a>
-                                        </div>
-                                        <div>
-                                            <a href="tel:+91 80983 33333" style="color: white;">+91 80983 33333</a>
-                                        </div> 
-                                        <div>
-                                             <a href="mailto:info@hindusthan.net" style="color: white;">info@hindusthan.net</a>
-                                        </div>
-    
-                                </ul>
-                            </div>
-                        </div>
-                        <div class="col-lg-3 col-sm-6 col-md-6">
-                            <div class="footer-widget">
-                                <h4>Our Campus</h4>
-                                <ul>
-                                    <li><a href='academics.html'><i class='bx bx-chevron-right'></i> Arts & Science</a></li>
-                                    <li><a href='admission.html'><i class='bx bx-chevron-right'></i> Engineering & Technology</a></li>
-                                    <li><a href='the-campus-experience.html'><i class='bx bx-chevron-right'></i> Institute of Technology</a></li>
-                                    <li><a href='alumni.php'><i class='bx bx-chevron-right'></i> College of Education</a></li>
-                                    <li><a href='the-campus-experience.html'><i class='bx bx-chevron-right'></i> School of Architecture</a></li>
-                                    <li><a href='graduate.html'><i class='bx bx-chevron-right'></i> Polytechnic College</a></li>
-                                    <li><a href='academics.html'><i class='bx bx-chevron-right'></i> Hindusthan School</a></li>
-                                    <li><a href='admission.html'><i class='bx bx-chevron-right'></i> International School</a></li>
-                                    <li><a href='the-campus-experience.html'><i class='bx bx-chevron-right'></i> College of Health Science</a></li>
-                                    <li><a href='alumni.php'><i class='bx bx-chevron-right'></i> College of Nursing</a></li>
-                                    <li><a href='the-campus-experience.html'><i class='bx bx-chevron-right'></i> College of Science & Commerce</a></li>
-
-                            </div>
-                        </div>
-                        <div class="col-lg-3 col-sm-6 col-md-6">
-                            <div class="footer-widget">
-                                <h4>Academics</h4>
-                                <ul>
-                                    <li><a href='how-to-apply.html'><i class='bx bx-chevron-right'></i> Apply For Admissions</a></li>
-                                    <li><a href='about-us.html'><i class='bx bx-chevron-right'></i> About us</a></li>
-                                    <li><a href='undergraduate.html'><i class='bx bx-chevron-right'></i> UG Course</a></li>
-                                    <li><a href='graduate.html'><i class='bx bx-chevron-right'></i> PG Course</a></li>
-                                    <li><a href='date-deadlines.html'><i class='bx bx-chevron-right'></i> Time Schedule</a></li>
-                                </ul>
-                            </div>
-                        </div>
-                        <div class="col-lg-3 col-sm-6 col-md-6">
-                            <div class="footer-widget">
-                                <h4>Location</h4>
-                                <ul>
-                                    <div id="map" class="map-pd">
-                                        <iframe src="https://www.google.com/maps/embed?pb=!1m14!1m8!1m3!1d62661.52189754748!2d76.99315200000001!3d11.012712!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x3a5265d0f0e202dd%3A0x6c1cb249318c77f!2shicas!5e0!3m2!1sen!2sin!4v1746593040542!5m2!1sen!2sin" width="600" height="450" style="border-radius:20px 20px 20px 20px;" allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>                                    </div>
-                                </ul>
-                            </div>
-                        </div>
-                    </div>
-                </div>
-            </div>
-            <div class="copy-right-area style-2">
-                <div class="container">
-                    <div class="row align-items-center">
-                        <div class="col-lg-4">
-                            <div class="cpr-left">
-                                <p style="font-size: 12.5px;">Design & Developed by<a href="https://novacodex.in/" style="color: black;"> NovaCodex </a> ( HICAS - IT Alumni )</p>
-                            </div>
-                        </div>
-                        <div class="col-lg-8">
-                            <div class="cpr-right">
-                                <ul>
-                                 <div class="cpr-left">
-                                    <p style="font-size: 15px;">Copyright© <a href="#">Hindusthan.net</a>, All rights reserved.</p>
-                                 </div>
-
-                                    <!-- <li><a href="#">Privacy Policy</a></li>
+                                <!-- <li><a href="#">Privacy Policy</a></li>
                                     <li><a href="#">Cookie Policy</a></li> -->
-                                </ul>
-                                <ul class="social-list">
-                                    <li><a href="https://www.facebook.com/Hindusthan.College.Coimbatore" target="_blank"><i class='bx bxl-facebook'></i></a></li>
-                                    <li><a href="https://www.instagram.com/hindusthancolleges" target="_blank"><i class='bx bxl-instagram-alt'></i></a></li>
-                                    <li><a href="#"><i class='bx bxl-twitter'></i></a></li>
-                                    <li><a href="https://www.linkedin.com/company/hindusthanedu/" target="_blank"><i class='bx bxl-linkedin-square'></i></a></li>
-                                </ul>
-                            </div>
+                            </ul>
+                            <ul class="social-list">
+                                <li><a href="https://www.facebook.com/Hindusthan.College.Coimbatore" target="_blank"><i
+                                            class='bx bxl-facebook'></i></a></li>
+                                <li><a href="https://www.instagram.com/hindusthancolleges" target="_blank"><i
+                                            class='bx bxl-instagram-alt'></i></a></li>
+                                <li><a href="https://x.com/Hindusthanhce?t=cH1BisxThpHw8G_iyNXYDA&s=09"><i
+                                            class='bx bxl-twitter'></i></a></li>
+                                <li><a href="https://www.linkedin.com/company/hindusthanedu/" target="_blank"><i
+                                            class='bx bxl-linkedin-square'></i></a></li>
+                            </ul>
                         </div>
                     </div>
                 </div>
             </div>
         </div>
-        <!-- End Footer Area -->
+    </div>
+    <!-- End Footer Area -->
 
-        <div class="go-top active">
-            <i class="bx bx-up-arrow-alt"></i>
+    <div class="go-top active">
+        <i class="bx bx-up-arrow-alt"></i>
+    </div>
+
+    <!-- existing code  -->
+
+    <!-- start  Floating Contact Button -->
+    <div class="floating-contact">
+        <div class="main-button" onclick="toggleContactOptions()">
+            <i class='bx bx-message-dots'></i>
         </div>
+        <div class="contact-options" id="contactOptions">
+            <a href="https://wa.me/918300604896?text=Hello%21%0AI%E2%80%99m%20interested%20in%20knowing%20more%20about%20your%20admissions.%0ACould%20you%20please%20share%20the%20details%20about%20courses%2C%20fees%2C%20eligibility%2C%20and%20the%20admission%20process%3F%0A%0AExcited%20to%20explore%20the%20opportunities%20at%20your%20institution.%20Thank%20you%21"
+                class="contact-option" target="_blank">
+                <i class='bx bxl-whatsapp'></i>
+                <span>WhatsApp Message</span>
+            </a>
+            <a href="https://admission.hindusthan.net/" class="contact-option">
+                <i class='bx bx-book-content'></i>
+                <span>Admission Enquiry</span>
+            </a>
+            <a href="contact-us.php" class="contact-option">
+                <i class='bx bx-envelope'></i>
+                <span>Quick Contact</span>
+            </a>
+        </div>
+    </div>
 
-             <!-- existing code  -->
-    
-                 <!-- start  Floating Contact Button -->
-                 <div class="floating-contact">
-                    <div class="main-button" onclick="toggleContactOptions()">
-                        <i class='bx bx-message-dots'></i>
-                    </div>
-                    <div class="contact-options" id="contactOptions">
-                        <a href="https://wa.me/9361197246?text=Hello%2C%20I%20would%20like%20to%20know%20more%20about%20your%20institution." class="contact-option" target="_blank">
-                            <i class='bx bxl-whatsapp'></i>
-                            <span>WhatsApp Message</span>
-                        </a>
-                        <a href="admission.html" class="contact-option">
-                            <i class='bx bx-book-content'></i>
-                            <span>Admission Enquiry</span>
-                        </a>
-                        <a href="contact-us.html" class="contact-option">
-                            <i class='bx bx-envelope'></i>
-                            <span>Quick Contact</span>
-                        </a>
-                    </div>
-                </div>
-            
-     <!--end Floating Contact Button --> 
+    <!--end Floating Contact Button -->
 
 
-        <!-- Links of JS files -->
-        <script src="assets/js/jquery.min.js"></script>
-        <script src="assets/js/aos.js"></script>
-        <script src="assets/js/bootstrap.min.js"></script>
-        <script src="assets/js/magnific-popup.min.js"></script>
-        <script src="assets/js/owl.carousel.min.js"></script>
-        <script src="assets/js/main.js"></script>
-        <script src="assets/js/messagefloating.js"></script>
-        <script src="assets/js/custom.js"></script>        
+    <!-- Links of JS files -->
+    <script src="assets/js/jquery.min.js"></script>
+    <script src="assets/js/aos.js"></script>
+    <script src="assets/js/bootstrap.min.js"></script>
+    <script src="assets/js/magnific-popup.min.js"></script>
+    <script src="assets/js/owl.carousel.min.js"></script>
+    <script src="assets/js/main.js"></script>
+    <script src="assets/js/messagefloating.js"></script>
+    <script src="assets/js/custom.js"></script>
 
- <!-- script for lastest news ticker start -->
-        <script>
-            async function loadTickerNews() {
-                try {
-                    const response = await fetch('get_ticker_news.php');
-                    if (!response.ok) throw new Error('Network response was not ok');
-                    
-                    const news = await response.json();
-                    const ticker = document.getElementById('newsTicker');
-                    
-                    if (news && news.length > 0) {
-                        ticker.innerHTML = news.map(item => {
-                            let content = `🌟 ${item.content}`;
-                            if (item.link_url || item.file_path) {
-                                const link = item.link_url || item.file_path;
-                                content = `<a href="${link}" target="_blank" style="color: inherit;">${content}</a>`;
-                            }
-                            return `<span class="news-ticker-item">${content}</span>`;
-                        }).join('');
-                        
-                        // Duplicate content for smooth infinite scroll
-                        ticker.innerHTML += ticker.innerHTML;
-                    } else {
-                        ticker.innerHTML = '<span class="news-ticker-item">Welcome to Hindusthan Educational Institutions</span>';
-                    }
-                } catch (error) {
-                    console.error('Error loading ticker news:', error);
+    <!-- script for lastest news ticker start -->
+    <script>
+        async function loadTickerNews() {
+            try {
+                const response = await fetch('get_ticker_news.php');
+                if (!response.ok) throw new Error('Network response was not ok');
+
+                const news = await response.json();
+                const ticker = document.getElementById('newsTicker');
+
+                if (news && news.length > 0) {
+                    ticker.innerHTML = news.map(item => {
+                        let content = `🌟 ${item.content}`;
+                        if (item.link_url || item.file_path) {
+                            const link = item.link_url || item.file_path;
+                            content = `<a href="${link}" target="_blank" style="color: inherit;">${content}</a>`;
+                        }
+                        return `<span class="news-ticker-item">${content}</span>`;
+                    }).join('');
+
+                    // Duplicate content for smooth infinite scroll
+                    ticker.innerHTML += ticker.innerHTML;
+                } else {
+                    ticker.innerHTML = '<span class="news-ticker-item">Welcome to Hindusthan Polytechnic College</span>';
                 }
+            } catch (error) {
+                console.error('Error loading ticker news:', error);
             }
-            
-            // Load news immediately when page loads
-            document.addEventListener('DOMContentLoaded', loadTickerNews);
-            
-            // Refresh every 5 minutes
-            setInterval(loadTickerNews, 300000);
-            </script>
+        }
+
+        // Load news immediately when page loads
+        document.addEventListener('DOMContentLoaded', loadTickerNews);
+
+        // Refresh every 5 minutes
+        setInterval(loadTickerNews, 300000);
+    </script>
 
 
- <!-- script for lastest news ticker end  -->
+    <!-- script for lastest news ticker end  -->
 
 
-    </body>
+</body>
 
 </html>

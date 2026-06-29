@@ -12,16 +12,26 @@ $filter = isset($_GET['filter']) ? sanitize($_GET['filter']) : '';
 // Get the view type from URL
 $status = isset($_GET['status']) ? sanitize($_GET['status']) : 'pending';
 
-// Prepare the SQL query with search and filter
-$sql = "SELECT e.*, CASE WHEN er.id IS NOT NULL THEN 1 ELSE 0 END as is_replied 
+        // Prepare the SQL query with search and filter
+        $sql = "SELECT e.*, 
+               er.reply_subject, 
+               er.reply_message, 
+               er.sent_at as reply_sent_at,
+               CASE WHEN er.id IS NOT NULL THEN 1 ELSE 0 END as is_replied 
         FROM enquiries e 
-        LEFT JOIN enquiry_replies er ON e.id = er.enquiry_id 
+        LEFT JOIN (
+            SELECT r1.* FROM enquiry_replies r1
+            INNER JOIN (
+                SELECT MAX(id) as max_id FROM enquiry_replies GROUP BY enquiry_id
+            ) r2 ON r1.id = r2.max_id
+        ) er ON e.id = er.enquiry_id 
         WHERE 1=1";
 
 // Add status filter
 if ($status === 'replied') {
     $sql .= " AND er.id IS NOT NULL";
-} else {
+}
+else {
     $sql .= " AND er.id IS NULL";
 }
 
@@ -31,7 +41,7 @@ if ($search) {
 if ($filter) {
     $sql .= " AND DATE(e.created_at) = :filter";
 }
-$sql .= " GROUP BY e.id ORDER BY e.created_at DESC";
+$sql .= " ORDER BY e.created_at DESC";
 
 $stmt = $conn->prepare($sql);
 if ($search) {
@@ -83,13 +93,13 @@ ob_start();
             <!-- Toggle Buttons -->
           <div class="d-flex justify-content-end">
             <div class="btn-group me-2 mb-4" role="group" aria-label="Toggle view">
-                <input type="radio" class="btn-check" name="viewType" id="pendingView" value="pending" <?php echo (!isset($_GET['status']) || $_GET['status'] === 'pending') ? 'checked' : ''; ?>>
+                <input type="radio" class="btn-check" name="viewType" id="pendingView" value="pending" <?php echo(!isset($_GET['status']) || $_GET['status'] === 'pending') ? 'checked' : ''; ?>>
                 <label class="btn btn-outline-warning" for="pendingView">
                     <i class="fas fa-clock me-1"></i> Pending
                     <span class="badge bg-warning ms-1" id="pendingCount">0</span>
                 </label>
 
-                <input type="radio" class="btn-check" name="viewType" id="repliedView" value="replied" <?php echo (isset($_GET['status']) && $_GET['status'] === 'replied') ? 'checked' : ''; ?>>
+                <input type="radio" class="btn-check" name="viewType" id="repliedView" value="replied" <?php echo(isset($_GET['status']) && $_GET['status'] === 'replied') ? 'checked' : ''; ?>>
                 <label class="btn btn-outline-success" for="repliedView">
                     <i class="fas fa-check-circle me-1"></i> Replied
                     <span class="badge bg-success ms-1" id="repliedCount">0</span>
@@ -114,7 +124,7 @@ ob_start();
                                 </tr>
                             </thead>
                             <tbody>
-                                <?php while($row = $stmt->fetch(PDO::FETCH_ASSOC)): ?>
+                                <?php while ($row = $stmt->fetch(PDO::FETCH_ASSOC)): ?>
                                 <tr>
                                     <td class="py-3"><?php echo $row['id']; ?></td>
                                     <td class="py-3"><?php echo htmlspecialchars($row['name']); ?></td>
@@ -143,11 +153,13 @@ ob_start();
 
 
                                     <td class="py-3">
-                                        <?php if($row['is_replied']): ?>
+                                        <?php if ($row['is_replied']): ?>
                                             <span class="badge bg-success"><i class="fas fa-check me-1"></i>Replied</span>
-                                        <?php else: ?>
+                                        <?php
+    else: ?>
                                             <span class="badge bg-danger"><i class="fas fa-times me-1"></i>Not Replied</span>
-                                        <?php endif; ?>
+                                        <?php
+    endif; ?>
                                     </td>
 
 
@@ -202,6 +214,41 @@ ob_start();
                                                     <label class="fw-bold"><i class="fas fa-comment-alt me-2"></i>Message:</label>
                                                     <p><?php echo nl2br(htmlspecialchars($row['message'])); ?></p>
                                                 </div>
+                                                
+                                                <?php if ($row['is_replied']): 
+                                                    $replyStmt = $conn->prepare("SELECT * FROM enquiry_replies WHERE enquiry_id = ? ORDER BY sent_at DESC");
+                                                    $replyStmt->execute([$row['id']]);
+                                                    $all_replies = $replyStmt->fetchAll(PDO::FETCH_ASSOC);
+                                                ?>
+                                                <hr>
+                                                <h6 class="text-primary mt-3"><i class="fas fa-reply-all me-2"></i>Reply History</h6>
+                                                
+                                                <div class="reply-history" style="max-height: 400px; overflow-y: auto; padding-right: 5px;">
+                                                    <?php foreach ($all_replies as $index => $reply): ?>
+                                                        <div class="card mb-3 border-<?php echo $index === 0 ? 'primary' : 'secondary'; ?> shadow-sm">
+                                                            <div class="card-header bg-<?php echo $index === 0 ? 'primary text-white' : 'light'; ?> py-2 d-flex justify-content-between align-items-center">
+                                                                <span>
+                                                                    <i class="fas fa-envelope-open-text me-2"></i> 
+                                                                    <?php echo $index === 0 ? 'Latest Reply' : 'Previous Reply'; ?>
+                                                                </span>
+                                                                <small><i class="fas fa-calendar-check me-1"></i> <?php echo date('M d, Y h:i A', strtotime($reply['sent_at'])); ?></small>
+                                                            </div>
+                                                            <div class="card-body py-2">
+                                                                <div class="mb-2">
+                                                                    <label class="fw-bold text-muted small">Subject:</label>
+                                                                    <p class="mb-1 fw-bold"><?php echo htmlspecialchars($reply['reply_subject']); ?></p>
+                                                                </div>
+                                                                <div>
+                                                                    <label class="fw-bold text-muted small">Message:</label>
+                                                                    <div class="p-2 bg-light rounded border border-secondary border-opacity-25" style="font-size: 0.95rem;">
+                                                                        <?php echo nl2br(htmlspecialchars($reply['reply_message'])); ?>
+                                                                    </div>
+                                                                </div>
+                                                            </div>
+                                                        </div>
+                                                    <?php endforeach; ?>
+                                                </div>
+                                                <?php endif; ?>
                                             </div>
                                         </div>
                                     </div>
@@ -243,7 +290,8 @@ ob_start();
                                         </div>
                                     </div>
                                 </div>
-                                <?php endwhile; ?>
+                                <?php
+endwhile; ?>
                             </tbody>
                         </table>
                     </div>
@@ -262,9 +310,9 @@ ob_start();
                 <button type="button" class="btn-close btn-close-white" data-bs-dismiss="modal"></button>
             </div>
             <div class="modal-body text-center py-4">
-                <i class="fas fa-envelope-open-text fa-3x text-success mb-3"></i>
-                <h5>Email Sent Successfully!</h5>
-                <p class="mb-0">Your reply has been sent and the enquiry has been marked as responded.</p>
+                <i id="successIcon" class="fas fa-check-circle fa-3x text-success mb-3"></i>
+                <h5 id="successTitle">Success!</h5>
+                <p class="mb-0" id="successMessage">Operation completed successfully.</p>
             </div>
             <div class="modal-footer">
                 <button type="button" class="btn btn-success" data-bs-dismiss="modal">Close</button>
@@ -273,17 +321,70 @@ ob_start();
     </div>
 </div>
 
-<!-- Add this script to handle the success message -->
+<!-- Error Modal -->
+<div class="modal fade" id="errorModal" tabindex="-1">
+    <div class="modal-dialog">
+        <div class="modal-content">
+            <div class="modal-header bg-danger text-white">
+                <h5 class="modal-title"><i class="fas fa-exclamation-circle me-2"></i>Error</h5>
+                <button type="button" class="btn-close btn-close-white" data-bs-dismiss="modal"></button>
+            </div>
+            <div class="modal-body text-center py-4">
+                <i class="fas fa-times-circle fa-3x text-danger mb-3"></i>
+                <h5 id="errorTitle">Operation Failed!</h5>
+                <p class="mb-0" id="errorMessage">Something went wrong.</p>
+            </div>
+            <div class="modal-footer">
+                <button type="button" class="btn btn-secondary" data-bs-dismiss="modal">Close</button>
+            </div>
+        </div>
+    </div>
+</div>
+
 <script>
     document.addEventListener('DOMContentLoaded', function() {
-        // Check for success parameter in URL
+        // Check for success/error parameter in URL
         const urlParams = new URLSearchParams(window.location.search);
+        
         if (urlParams.get('success') === '1') {
+            const message = urlParams.get('message') ? decodeURIComponent(urlParams.get('message').replace(/\+/g, ' ')) : 'Operation successful';
+            const successModalEl = document.getElementById('successModal');
+            const successTitle = document.getElementById('successTitle');
+            const successMessage = document.getElementById('successMessage');
+            const successIcon = document.getElementById('successIcon');
+
+            // Customize based on message content
+            if (message.toLowerCase().includes('deleted')) {
+                successTitle.textContent = 'Enquiry Deleted!';
+                successMessage.textContent = 'The enquiry has been deleted successfully.';
+                successIcon.className = 'fas fa-trash-alt fa-3x text-success mb-3';
+            } else if (message.toLowerCase().includes('reply sent')) {
+                successTitle.textContent = 'Email Sent Successfully!';
+                successMessage.textContent = 'Your reply has been sent and the enquiry has been marked as responded.';
+                successIcon.className = 'fas fa-envelope-open-text fa-3x text-success mb-3';
+            } else {
+                successTitle.textContent = 'Success!';
+                successMessage.textContent = message;
+                successIcon.className = 'fas fa-check-circle fa-3x text-success mb-3';
+            }
+
             // Show success modal
-            const successModal = new bootstrap.Modal(document.getElementById('successModal'));
+            const successModal = new bootstrap.Modal(successModalEl);
             successModal.show();
             
-            // Remove success parameter from URL
+            // Remove parameters from URL
+            window.history.replaceState({}, document.title, window.location.pathname);
+        }
+        
+        if (urlParams.get('error') === '1') {
+            // Show error modal
+            const message = urlParams.get('message') || 'An error occurred during the operation.';
+            document.getElementById('errorMessage').textContent = decodeURIComponent(message.replace(/\+/g, ' '));
+            
+            const errorModal = new bootstrap.Modal(document.getElementById('errorModal'));
+            errorModal.show();
+            
+            // Remove parameters from URL
             window.history.replaceState({}, document.title, window.location.pathname);
         }
     });

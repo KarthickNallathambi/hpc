@@ -35,6 +35,7 @@ if ($_SERVER["REQUEST_METHOD"] == "POST") {
     <title>Admin Login</title>
     <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="icon" href="../../assets/hindusthan_images/hindusthan_logo1.png" type="image/png">
 
     <link rel="stylesheet" href="../../assets/css/aos.css">
         <link rel="stylesheet" href="../../assets/css/bootstrap.min.css">
@@ -54,7 +55,7 @@ if ($_SERVER["REQUEST_METHOD"] == "POST") {
             <div class="col-md-6">
                 <div class="card">
                     <div class="card-header">
-                        <h3 class="text-center">Admin Hindusthan Login</h3>
+                        <h3 class="text-center">Admin <span style="color: #ed6f26;">HPC Login</span></h3>
                     </div>
                     <div class="card-body">
                         <?php if($error): ?>

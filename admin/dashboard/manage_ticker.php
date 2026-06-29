@@ -98,13 +98,16 @@ if ($_SERVER['REQUEST_METHOD'] === 'POST') {
 
                 $stmt = $conn->prepare("DELETE FROM ticker_news WHERE id = ?");
                 $stmt->execute([$_POST['id']]);
-                // Add this case in the switch statement after case 'delete':
-                case 'update_status':
-                    $id = $_POST['id'];
-                    $status = $_POST['status'];
+                break;
+            case 'update_status':
+                $id = $_POST['id'] ?? null;
+                $status = $_POST['status'] ?? null;
+
+                if ($id !== null && $status !== null) {
                     $stmt = $conn->prepare("UPDATE ticker_news SET status = ? WHERE id = ?");
                     $stmt->execute([$status, $id]);
-                    break;
+                }
+                break;
 
         }
     }
@@ -120,9 +123,6 @@ ob_start();
 
     <h2 class="mb-4">Manage Ticker News</h2>
     
-
- 
-
     <!-- Add New Form -->
     <div class="card">
         <div class="card-body">

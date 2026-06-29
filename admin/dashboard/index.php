@@ -10,9 +10,10 @@ try {
     $stats = [
         'admin_users' => 0,
         'enquiries' => 0,
+        'grievances' => 0,
         'news_events' => 0,
-        'alumni' => 0
-
+        'alumni' => 0,
+        'faculty' => 0
     ];
 
     $stmt = $conn->query("SELECT COUNT(*) as count FROM admin_users");
@@ -21,11 +22,17 @@ try {
     $stmt = $conn->query("SELECT COUNT(*) as count FROM enquiries");
     $stats['enquiries'] = $stmt->fetch(PDO::FETCH_ASSOC)['count'];
 
+    $stmt = $conn->query("SELECT COUNT(*) as count FROM student_grievances");
+    $stats['grievances'] = $stmt->fetch(PDO::FETCH_ASSOC)['count'];
+
     $stmt = $conn->query("SELECT COUNT(*) as count FROM news_events");
     $stats['news_events'] = $stmt->fetch(PDO::FETCH_ASSOC)['count'];
 
     $stmt = $conn->query("SELECT COUNT(*) as count FROM alumni");
     $stats['alumni'] = $stmt->fetch(PDO::FETCH_ASSOC)['count'];
+
+     $stmt = $conn->query("SELECT COUNT(*) as count FROM faculty");
+     $stats['faculty'] = $stmt->fetch(PDO::FETCH_ASSOC)['count'];
 
   
 } catch(PDOException $e) {
@@ -76,6 +83,15 @@ ob_start();
         </div>
     </div>
     <div class="col-md-4 mb-4">
+        <div class="card bg-danger text-white">
+            <div class="card-body">
+                <h5 class="card-title">Student Grievances</h5>
+                <h2 class="card-text"><?php echo $stats['grievances']; ?></h2>
+                <a href="view_grievance.php" class="btn btn-light">View Grievances</a>
+            </div>
+        </div>
+    </div>
+    <div class="col-md-4 mb-4">
         <div class="card bg-primary text-white">
             <div class="card-body">
                 <h5 class="card-title">Alumni</h5>
@@ -84,6 +100,15 @@ ob_start();
             </div>
         </div>
     </div>
+    <!-- <div class="col-md-4 mb-4">
+        <div class="card bg-primary text-white">
+            <div class="card-body">
+                <h5 class="card-title">faculty</h5>
+                <h2 class="card-text"><?php echo $stats['faculty']; ?></h2>
+                <a href="manage_faculty.php" class="btn btn-light">View faculties</a>
+            </div>
+        </div>
+    </div> -->
 
 </div>
 
